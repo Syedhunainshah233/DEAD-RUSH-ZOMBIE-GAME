@@ -1,0 +1,66 @@
+#!/bin/bash
+# Starts an Android emulator on the build machine, plays a little and takes pictures.
+# This build uses Google's own sample ad units ("emulator_test"), never the real ones.
+set -x
+PKG=com.syedtechdevelopers.deadrushzombiegame
+SDK="$ANDROID_HOME"; IMG="system-images;android-34;google_apis;x86_64"
+mkdir -p shots "$HOME/.android/avd"
+export ANDROID_USER_HOME="$HOME/.android" ANDROID_AVD_HOME="$HOME/.android/avd"
+echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" "emulator" "$IMG" > /dev/null
+echo no | "$SDK/cmdline-tools/latest/bin/avdmanager" create avd -f -n t -k "$IMG" -d pixel_6
+ADBX="$SDK/platform-tools/adb"
+ADB() { timeout 60 "$ADBX" "$@"; }
+(cd android/build 2>/dev/null && ./gradlew --stop) || true      # free the memory used by the APK build
+start_phone() {
+  "$SDK/emulator/emulator" -avd t -no-window -no-audio -no-boot-anim -no-snapshot -gpu ${GPU:-swiftshader_indirect} -memory 3072 -cores 3 >> emulator.log 2>&1 &
+  EMU=$!
+  timeout 300 "$ADBX" wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done' || return 1
+  sleep 10
+  ADB shell settings put global window_animation_scale 0
+  ADB shell settings put secure immersive_mode_confirmations confirmed
+  ADB logcat -G 16M; ADB logcat -c
+}
+# keeps the log of the game; if the emulator itself died it says so and starts it again
+note() {
+  echo "== $1" >> emulator-game.log
+  ADB logcat -d 2>/dev/null | grep -E "godot|Godot|FATAL|AndroidRuntime|poing|test device|DEBUG  |lowmemorykiller" | grep -v "GMA Debug" | tail -250 >> emulator-game.log
+  if kill -0 $EMU 2>/dev/null && ADB shell true; then return 0; fi
+  echo "EMULATOR ITSELF STOPPED after: $1" | tee -a emulator-game.log shots/alive.txt; free -m >> emulator-game.log
+  kill -9 $EMU 2>/dev/null; sleep 5; start_phone
+}
+start_phone || exit 1
+ADB install -r test/DeadRushTest.apk || exit 1
+W=2400; H=1080      # the taps below are in thousandths of the screen
+shot() { ADB exec-out screencap -p > "shots/$1.png"; [ -s "shots/$1.png" ] || rm -f "shots/$1.png"; }
+tap() { ADB shell input tap $(( W * $1 / 1000 )) $(( H * $2 / 1000 )); }
+run() { ADB shell monkey -p $PKG -c android.intent.category.LAUNCHER 1; }
+alive() { if ADB shell dumpsys window | grep -q "Not Responding"; then echo "NOT RESPONDING: $1" | tee -a shots/alive.txt; return; fi; ADB shell dumpsys activity activities | grep -E "ResumedActivity" | grep -q $PKG && echo "GAME RUNNING: $1" | tee -a shots/alive.txt; }
+hold() { ADB shell input swipe $(( W * $1 / 1000 )) $(( H * $2 / 1000 )) $(( W * $1 / 1000 + 2 )) $(( H * $2 / 1000 )) $3; }
+save() { ADB shell am force-stop $PKG; echo "$1" > save.json; ADB push save.json /data/local/tmp/save.json; ADB shell "run-as $PKG sh -c 'cat /data/local/tmp/save.json > files/save_v2.json'"; rm save.json; }
+mem() { ADB shell dumpsys meminfo $PKG | grep -E "TOTAL PSS|Graphics:|Native Heap:|GL mtrack" | head -4 | sed "s/^/$1 /" | tee -a shots/mem.txt; }
+# 1. first launch: no ad on the way in, home page with the banner, then a match
+run; sleep 14; shot a1_open; sleep 14; shot a2_home; alive "home page"; mem home
+tap 164 649; sleep 6; shot a3_match; hold 952 890 9000 & sleep 6; shot a4_driving; wait $!; sleep 1; hold 952 890 14000; sleep 6; shot a5_result; alive "first match"
+note "first launch and match"
+# 2. later launch on level 5: app open ad, home page, match, ad, result with the native ad
+save '{"v":5,"money":900000,"runs":7,"stage":4,"open":5,"cars":5,"levels":[{},{},{},{},{"best":1300,"checkpoints":1,"start":0,"car":4}],"mute":false,"rich":true}'
+run; sleep 9; shot b1_open; sleep 6; shot b2_open; tap 975 57; sleep 2; tap 60 60; sleep 6; shot b3_home; alive "second launch"; mem home5
+tap 164 649; sleep 5; hold 952 890 26000; shot b4_level5; mem level5; sleep 5; shot b5_ad; sleep 7; shot b6_ad; tap 975 57; sleep 2; tap 60 60; sleep 5; shot b7_result; sleep 4; shot b8_result; alive "match, ad, result"
+note "level 5, ads"
+# 3. garage and its rewarded ad
+tap 210 865; sleep 4; shot c1_garage; tap 547 186; sleep 14; shot c2_reward; sleep 24; shot c3_reward; tap 975 57; sleep 4; tap 60 60; sleep 4; shot c4_garage; alive "garage"
+note "garage"
+# 4. no internet: the game must still open and play
+ADB shell am force-stop $PKG; ADB shell svc wifi disable; ADB shell svc data disable; sleep 3
+run; sleep 16; shot d1_offline; tap 164 649; sleep 5; shot d2_offline; alive "no internet"
+ADB shell svc wifi enable; ADB shell svc data enable
+# 5. every level opens
+for l in 0 1 2 3; do
+  save "{\"v\":5,\"money\":5000,\"runs\":1,\"stage\":$l,\"open\":5,\"cars\":5,\"levels\":[],\"mute\":false,\"rich\":true}"
+  run; sleep 13; tap 164 649; sleep 5; hold 952 890 6000; shot e$((l + 1))_level; mem level$((l + 1)); alive "level $((l + 1))"
+done
+note "levels"
+ADB emu kill || true
+cat shots/alive.txt; grep -q "GAME RUNNING: level 4" shots/alive.txt

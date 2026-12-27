@@ -1,0 +1,11 @@
+.godot/
+/android/
+/build/
+/test/
+*.log
+shots/
+*.jks
+*.keystore
+!/ci/test.keystore
+signing.txt
+apk-info.txt
