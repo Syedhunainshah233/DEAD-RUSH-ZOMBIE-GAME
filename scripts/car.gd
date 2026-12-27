@@ -88,6 +88,7 @@ var _air := 0.0
 var _back := 0.0                     # rukne ke baad brake kitni der se dabi hai
 var _aim := 0.0                      # hawa mein: jahan utarna hai wahan ki dhalan
 var _rolled := 0.0
+var _park := 0.0                      # khari gaari ko dhalan par bilkul jamane wali taqat
 var _touch := false
 var _fall := 0.0
 var _since := 9.0                    # chhat / body zameen ko aakhri dafa kab lagi
@@ -158,6 +159,7 @@ func setup(at: Vector2) -> void:
 	_aim = 0.0
 	_back = 0.0
 	_rolled = 0.0
+	_park = 0.0
 	_heat = 0.0
 	_first = -1.0
 	_land = {}
@@ -433,6 +435,7 @@ func _physics(dt: float) -> void:
 		vel.y = maxf(vel.y, maxf(vel.x, 0.0) * 0.8 if terrain.ceil_at(pos.x + 8.0) > lid + 1.0 else 0.0)
 		pos.y = maxf(pos.y, lid + tall - 4.0)
 	_since = 0.0 if _touch else _since + dt
+	_stand(dt)
 	var free: bool = not on[0] and not on[1]
 	_lean(free, dt)
 	if free and not _touch:
@@ -459,6 +462,18 @@ func _physics(dt: float) -> void:
 	omega = clampf(omega, -SPIN_MAX, SPIN_MAX)
 	pos += vel * dt
 	ang += omega * dt
+
+
+## Ruki hui gaari dhalan par bilkul jam jati hai, aahista aahista phisalti nahi.
+func _stand(dt: float) -> void:
+	var held: bool = power <= 0.0 and not boosting and tilt == 0.0 and (on[0] or on[1]) and cos(ang) > 0.4 and _back <= BACK_WAIT
+	if not held or absf(spin[0]) > 36.0 or vel.length() > 60.0:
+		_park = 0.0
+		return
+	var n := _normal(pos.x)
+	var t := Vector2(-n.y, n.x)
+	_park = clampf(_park - vel.dot(t) * 64.0 * dt, -760.0, 760.0)
+	vel += t * _park * dt
 
 
 ## Jhukao: TILT ke button. Koi button na ho to hawa mein gaari utrai ki dhalan par khud baithti hai.

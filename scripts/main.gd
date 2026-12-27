@@ -9,7 +9,8 @@ const STOP_WAIT := 5.0               # gaari ruk jaye to itne second baad khud n
 const SHOT_LEN := 11.0               # home screen: har manzar itne second
 const OFF_ORDER := ["gun", "engine", "nitro", "armor", "fuel", "wheels"]      # station par purane hisse isi tarteeb se utarte hain
 const PUMP_TIME := 2.5               # tanki bharne mein itne second
-const FUEL_WAIT := 2.0               # fuel khatam hone ke itne second baad nateeja
+const FUEL_WAIT := 2.0               # fuel khatam ho AUR gaari poori tarah ruk jaye, us ke itne second baad nateeja
+const STILL := 4.0                   # poori tarah ruki hui: itne px (10 cm) se zyada na hile
 const FLIP_WAIT := 4.0               # ulat jaye to itne second baad nateeja
 
 var state := MENU
@@ -44,6 +45,8 @@ var _tip_at := Vector2.ZERO
 var stop_t := 0.0
 var flip_t := 0.0
 var fuel_t := 0.0
+var _rest_at := Vector2.ZERO           # fuel khatam hone par gaari yahan aakhri dafa hili thi
+var _rest_ang := 0.0
 var next_check := 0
 var _speed_t := 0.0
 var _wheelie := 0.0
@@ -505,8 +508,13 @@ func _rules(delta: float) -> void:
 		Sfx.play("eng_blow", 0.0)
 		_finish("CAR WRECKED", false, 1.5)
 		return
-	# fuel khatam: 2 second
-	fuel_t = fuel_t + delta if car.fuel <= 0.0 else 0.0
+	# fuel khatam: gaari apne zor par chalti rehti hai. Zara si bhi hile to ginti shuru se, poori ruk jaye to 2 second baad nateeja
+	if car.fuel > 0.0 or car.boosting or car.pos.distance_to(_rest_at) > STILL or absf(car.ang - _rest_ang) > 0.05:
+		_rest_at = car.pos
+		_rest_ang = car.ang
+		fuel_t = 0.0
+	else:
+		fuel_t += delta
 	if fuel_t >= FUEL_WAIT:
 		_finish("OUT OF FUEL", false, 0.0)
 		return
@@ -794,7 +802,7 @@ func _on_kill(z: Horde.Z, at: Vector2, by: String) -> void:
 			var pay: float = float(Game.PAY_KILL[z.kind])
 			if combo >= 5:                   # lamba combo = zyada paisa aur thora nitro
 				pay += 0.25 * mini(combo / 5, 4)
-				car.nitro = minf(car.nitro + 0.06, car.nitro_max)
+				_top_up(0.06)
 			pay = maxf(roundf(pay * Game.rate(distance) * float(Game.PAY_CROWD[Game.zone_at(distance)])), 1.0)
 			earned.zombies += pay
 			_tip += pay
@@ -846,6 +854,12 @@ func _on_zombie_sound(what: String, z: Horde.Z) -> void:
 			_stop = 0.08
 
 
+## Combo aur flip se booster. Khali tanki par nahi: warna gaari sirf booster par chalti rahe aur kabhi na ruke
+func _top_up(sec: float) -> void:
+	if car.fuel > 0.0:
+		car.nitro = minf(car.nitro + sec, car.nitro_max)
+
+
 func _on_pickup(_kind: String, at: Vector2) -> void:
 	if state != RUN:
 		return
@@ -893,7 +907,7 @@ func _on_land(info: Dictionary) -> void:
 	var pay: float = info.air * Game.PAY_LAND * (2.0 if info.clean else 1.0) * Game.rate(distance)
 	if info.flips > 0:
 		pay += Game.PAY_FLIP * info.flips * info.flips * Game.rate(distance)
-		car.nitro = minf(car.nitro + 0.8 * info.flips, car.nitro_max)
+		_top_up(0.8 * info.flips)
 		fx.word(car.pos + Vector2(0, -140), "%sFLIP!  +%s" % ["" if info.flips == 1 else "%dx " % info.flips, Art.cash(int(pay))], Art.BLUE, 42)
 		Sfx.ui("flip", -2.0)
 	elif info.clean:

@@ -21,10 +21,12 @@ Naam aur logo SyedTechdevelopers ka hai (27 December 2026). Icon `icon.png`, hom
 | Garage mein gaari badalna | C | oopar gaari ka button |
 | Garage se shuru | Enter | DRIVE |
 
+Phone par baayan haath: TILT, TILT, FIRE, JET. Daayan haath: BRAKE, GAS.
+
 TILT zameen par wheelie karata hai, hawa mein flip, aur ulti gaari ko seedha karta hai. Koi button na dabayein to gaari hawa mein khud utrai ke hisab se seedhi rehti hai.
 
 ## Qaide
-- Fuel khatam: 2 second baad nateeja. Fuel khatam ho to brake sirf rokti hai, gaari peeche nahi jati.
+- Fuel khatam: engine band, gaari apne zor par lurhakti rehti hai. Jab poori tarah ruk jaye (zara bhi na hile) us ke 2 second baad nateeja. Khali tanki par bhi checkpoint ke gate tak lurhak jaye to checkpoint mil jata hai. Fuel khatam ho to brake sirf rokti hai, gaari peeche nahi jati.
 - Gaari ruk jaye: screen par kuch nahi aata, 5 second baad nateeja khud aa jata hai.
 - Gaari ulat jaye: 4 second. TILT ke button chamakte hain, un se gaari seedhi ho jati hai.
 - 5 level, har level 5000 meter, checkpoint 1250, 2500 aur 3750 par. Har checkpoint par fuel station hai: gaari khud pump tak jati hai, tanki, goli, jet aur marammat poori hoti hai, paisa mil jata hai aur garage khulta hai. Garage har station par alag hai. Agla run usi station se shuru hota hai.

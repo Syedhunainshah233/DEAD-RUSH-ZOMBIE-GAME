@@ -152,17 +152,17 @@ func rects() -> Dictionary:
 	if mode == "wait":
 		return {}
 	# sab button ek hi qatar mein, sab se neeche: gaari aur aage ka raasta khula rahe
-	# baayan haath: TILT peeche / aage.  daayan haath: FIRE, JET, BRAKE, GAS
+	# baayan haath: TILT peeche / aage, FIRE, JET.  daayan haath: BRAKE, GAS
 	var y := a.end.y - BIG
 	var g := Ui.GAP
 	var d := {"back": Rect2(a.position.x, y, BIG, BIG), "lean": Rect2(a.position.x + BIG + g, y, BIG, BIG),
 		"gas": Rect2(a.end.x - BIG, y, BIG, BIG), "brake": Rect2(a.end.x - BIG * 2.0 - g, y, BIG, BIG),
 		"pause": Rect2(a.end.x - TOP_H, a.position.y, TOP_H, TOP_H)}
-	var x := a.end.x - BIG * 2.0 - g * 2.0 - SMALL
-	for n: String in ["nitro", "fire"]:
+	var x := a.position.x + BIG * 2.0 + g * 2.0
+	for n: String in ["fire", "nitro"]:
 		if Game.level.nitro > 0 if n == "nitro" else Game.level.gun > 0:
 			d[n] = Rect2(x, a.end.y - SMALL, SMALL, SMALL)
-			x -= SMALL + g
+			x += SMALL + g
 	return d
 
 
