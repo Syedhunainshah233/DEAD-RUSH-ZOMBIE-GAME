@@ -65,8 +65,8 @@ no_ad() { if ad_on; then echo "AD WHERE NONE BELONGS: $1" | tee -a shots/alive.t
 play() { tap 164 649; sleep 6; no_ad "$1"; }
 # 1. first launch: no ad on the way in, home page with the banner, START, a match, its result, GARAGE, an ad
 run; sleep 14; shot a1_open; sleep 14; shot a2_home; alive "home page"; mem home
-play a3_start; shot a3_match; hold 952 890 9000 & sleep 6; shot a4_driving; wait $!; sleep 1; hold 952 890 14000; sleep 6; shot a5_result; no_ad "first result page"; alive "first match"
-for _ in 1 2 3; do tap 407 866; sleep 2; if ad_wait a6_garage_ad 30; then ad_close a6_garage_ad; break; fi; done; sleep 4; shot a7_garage; alive "result, ad, garage"
+play a3_start; shot a3_match; hold 952 890 9000 & sleep 6; shot a4_driving; wait $!; sleep 1; hold 952 890 14000; sleep 110; shot a5_result; no_ad "first result page"; alive "first match"      # the emulator runs the game about five times slower
+for _ in 1 2 3 4 5; do tap 407 866; sleep 2; if ad_wait a6_garage_ad 20; then ad_close a6_garage_ad; break; fi; done; sleep 4; shot a7_garage; alive "result, ad, garage"
 note "first launch and match"
 # 2. later launch on level 5: app open ad, home page, level cards, START, match, result, DRIVE AGAIN, ad, match
 save '{"v":5,"money":900000,"runs":7,"stage":4,"open":5,"cars":5,"levels":[{},{},{},{},{"best":1300,"checkpoints":1,"start":0,"car":4}],"mute":false,"rich":true}'
