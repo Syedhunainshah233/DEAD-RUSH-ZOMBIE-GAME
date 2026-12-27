@@ -62,8 +62,8 @@ save '{"v":5,"money":900000,"runs":7,"stage":4,"open":5,"cars":5,"levels":[{},{}
 run; sleep 8; ad_wait b1_app_open 50 && ad_close b1_app_open; sleep 6; shot b2_home; alive "second launch"; mem home5
 tap 140 776; sleep 3; shot b3_levels; ADB shell input keyevent 4; sleep 3
 play b4_start_ad; hold 952 890 45000; shot b4_level5; mem level5
-sleep 40; shot b6_result; if ad_on; then echo "AD WHERE NONE BELONGS" | tee -a shots/alive.txt; fi; alive "ad, match, result"
-tap 592 866; sleep 2; ad_wait b7_again_ad 60 && ad_close b7_again_ad; sleep 4; shot b8_again; alive "drive again, ad, match"
+sleep 75; shot b6_result; if ad_on; then echo "AD WHERE NONE BELONGS" | tee -a shots/alive.txt; fi; alive "ad, match, result"
+for _ in 1 2; do tap 592 866; sleep 2; if ad_wait b7_again_ad 40; then ad_close b7_again_ad; break; fi; done; sleep 4; shot b8_again; alive "drive again, ad, match"
 ADB shell input keyevent 4; sleep 2; shot b9_pause; tap 442 600; sleep 4
 note "level 5, ads"
 # 3. garage and its rewarded ad, then DRIVE
