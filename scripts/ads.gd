@@ -90,6 +90,12 @@ func now() -> float:
 	return Time.get_ticks_msec() / 1000.0
 
 
+## Sirf emulator wali test build ki log mein
+func _say(s: String) -> void:
+	if _ids == SAMPLE_IDS:
+		print("ADS %.1f: %s" % [now(), s])
+
+
 # ------------------------------------------------------------- SHURU: ijazat (GDPR), phir AdMob
 ## done: ijazat ka sawal nimat gaya
 func start() -> void:
@@ -140,11 +146,13 @@ func _load(kind: String) -> void:
 		return
 	_loading[kind] = true
 	var good := func(ad: Variant) -> void:
+		_say(kind + " mila")
 		_loading[kind] = false
 		_wait[kind] = 0.0
 		_ads[kind] = ad
 		_born[kind] = now()
-	var bad := func(_e: LoadAdError) -> void:
+	var bad := func(e: LoadAdError) -> void:
+		_say(kind + " nahi mila: " + e.message)
 		_loading[kind] = false
 		_retry(kind, _load.bind(kind))
 	var ask := AdRequest.new()
@@ -394,8 +402,10 @@ func _load_native() -> void:
 	if not live or not _up or _native != null or _loading.get("native", false):
 		return
 	_loading.native = true
-	NativeOverlayAd.load(_ids.native, AdRequest.new(), NativeAdOptions.new(), func(ad: NativeOverlayAd, _e: LoadAdError) -> void:
+	_say("native manga")
+	NativeOverlayAd.load(_ids.native, AdRequest.new(), NativeAdOptions.new(), func(ad: NativeOverlayAd, e: LoadAdError) -> void:
 		_loading.native = false
+		_say("native mila" if ad else "native nahi mila: " + (e.message if e else "?"))
 		if ad == null:
 			_retry("native", _load_native)
 			return
@@ -423,6 +433,8 @@ func native(r: Rect2) -> void:
 	style.secondary_text = _words(Color("b9ae9c"), 12)
 	style.tertiary_text = _words(Color("b9ae9c"), 12)
 	style.call_to_action_text = _words(Color("1d1408"), 15, Color("f0b429"))
+	_say("native dikhao %s u %.2f" % [r, u])
+	_native.on_template_rendered = func() -> void: _say("native bana %d x %d" % [_native.get_template_width_in_pixels(), _native.get_template_height_in_pixels()])
 	_native.render_template(style, AdPosition.custom(int(r.position.x / u), int(r.position.y / u)), AdSize.new(int(r.size.x / u), int(r.size.y / u)))
 
 
