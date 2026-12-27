@@ -70,6 +70,7 @@ var _count := 0
 var _last := -999.0                  # aakhri poori screen wala ad kab band hua
 var _away := 0.0
 var _fingers := {}
+var _fps := 60
 var _cover: Control
 var _banner: AdView
 var _banner_want := false
@@ -296,6 +297,7 @@ func _show(kind: String) -> bool:
 	_cards(false)
 	var was := get_tree().paused
 	get_tree().paused = true
+	_rest(true)
 	AudioServer.set_bus_mute(0, true)
 	var gift := kind == "rewarded" or kind == "bonus"
 	if fake:
@@ -319,12 +321,25 @@ func _show(kind: String) -> bool:
 		ad.destroy()
 		_load(kind)
 	AudioServer.set_bus_mute(0, Game.mute)
+	_rest(false)
 	get_tree().paused = was
 	busy = false
 	_fingers = {}
 	_last = now()
 	_cards(true)
 	return _earned
+
+
+## Ad ke peeche game har frame dobara nahi banti: phone ki poori taqat ad ko milti hai, ad foran khulta aur band hota hai
+func _rest(on: bool) -> void:
+	if fake:
+		return
+	if on:
+		_fps = Engine.max_fps
+	Engine.max_fps = 15 if on else _fps
+	OS.low_processor_usage_mode = on
+	if is_instance_valid(_cover):
+		_cover.set_process(not on)
 
 
 func _finger(e: InputEvent) -> void:

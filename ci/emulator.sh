@@ -36,7 +36,15 @@ W=2400; H=1080      # the taps below are in thousandths of the screen
 shot() { ADB exec-out screencap -p > "shots/$1.png"; [ -s "shots/$1.png" ] || rm -f "shots/$1.png"; }
 tap() { ADB shell input tap $(( W * $1 / 1000 )) $(( H * $2 / 1000 )); }
 run() { ADB shell monkey -p $PKG -c android.intent.category.LAUNCHER 1; }
-alive() { if ADB shell dumpsys window | grep -q "Not Responding"; then echo "NOT RESPONDING: $1" | tee -a shots/alive.txt; return; fi; ADB shell dumpsys activity activities | grep -E "ResumedActivity" | grep -q $PKG && echo "GAME RUNNING: $1" | tee -a shots/alive.txt; }
+# "isn't responding" box: say why (reason, what the game was doing), then press Wait
+hung() {
+  ADB shell dumpsys window | grep -q "Not Responding" || return 1
+  echo "NOT RESPONDING: $1" | tee -a shots/alive.txt; shot "$1_hung"
+  { echo "== NOT RESPONDING $1"; ADB logcat -d | grep -E -A 40 "ActivityManager: ANR in" | tail -60
+    ADB root > /dev/null; sleep 3; ADB shell 'cat $(ls -t /data/anr/* | head -1)' > anr.txt; grep -E -A 45 '^"main"' anr.txt | head -60; grep -E -A 30 '^"(GLThread|Chrome_InProcGpu|CrRendererMain)' anr.txt | head -120; } >> shots/anr.log 2>&1
+  tap 325 620; sleep 3; return 0
+}
+alive() { hung "$1" && return; ADB shell dumpsys activity activities | grep -E "ResumedActivity" | grep -q $PKG && echo "GAME RUNNING: $1" | tee -a shots/alive.txt; }
 hold() { ADB shell input swipe $(( W * $1 / 1000 )) $(( H * $2 / 1000 )) $(( W * $1 / 1000 + 2 )) $(( H * $2 / 1000 )) $3; }
 save() { ADB shell am force-stop $PKG; echo "$1" > save.json; ADB push save.json /data/local/tmp/save.json; ADB shell "run-as $PKG sh -c 'cat /data/local/tmp/save.json > files/save_v2.json'"; rm save.json; }
 mem() { ADB shell dumpsys meminfo $PKG | grep -E "TOTAL PSS|Graphics:|Native Heap:|GL mtrack" | head -4 | sed "s/^/$1 /" | tee -a shots/mem.txt; }
@@ -46,6 +54,7 @@ ad_wait() { for _ in $(seq $(( $2 / 2 ))); do if ad_on; then sleep 4; shot "$1";
 ad_close() {
   for i in 1 2 3 4 5 6 7 8 9; do
     ad_on || { echo "AD CLOSED: $1" | tee -a shots/alive.txt; return; }
+    hung "$1"
     case $(( i % 3 )) in 1) ADB shell input keyevent 4;; 2) tap 975 57;; 0) tap 25 57;; esac
     sleep 4
   done
@@ -59,7 +68,7 @@ play a3_start_ad; shot a3_match; hold 952 890 9000 & sleep 6; shot a4_driving; w
 note "first launch and match"
 # 2. later launch on level 5: app open ad, home page, level cards, START, ad, match, result, DRIVE AGAIN, ad, match
 save '{"v":5,"money":900000,"runs":7,"stage":4,"open":5,"cars":5,"levels":[{},{},{},{},{"best":1300,"checkpoints":1,"start":0,"car":4}],"mute":false,"rich":true}'
-run; sleep 8; ad_wait b1_app_open 50 && ad_close b1_app_open; sleep 6; shot b2_home; alive "second launch"; mem home5
+for n in 1 2 3 4 5; do run; sleep 8; ad_wait b1_app_open$n 50 && ad_close b1_app_open$n; [ $n = 5 ] || ADB shell am force-stop $PKG; sleep 3; done; sleep 3; shot b2_home; alive "second launch"; mem home5
 tap 140 776; sleep 3; shot b3_levels; ADB shell input keyevent 4; sleep 3
 play b4_start_ad; hold 952 890 45000; shot b4_level5; mem level5
 sleep 75; shot b6_result; if ad_on; then echo "AD WHERE NONE BELONGS" | tee -a shots/alive.txt; fi; alive "ad, match, result"
