@@ -549,7 +549,7 @@ func _wheel(i: int, dt: float) -> void:
 			torque = clampf(-s * 45.0, -760.0, 760.0) * q * brake                    # sirf rokna: gaari khari rehti hai
 	else:
 		torque = -clampf(s, -45.0, 45.0) * q
-		if absf(s) < 36.0:                             # ruki gaari dhalan par khud peeche nahi phisalti
+		if absf(s) < 36.0 and not boosting:            # ruki gaari dhalan par khud peeche nahi phisalti. Jet jale to pahiye azaad: akela booster bhi dhakelta hai
 			torque = clampf(-s * 45.0, -420.0, 420.0) * q
 	s += (torque - f) / (WHEEL_MASS * q) * dt
 	spin[i] = s

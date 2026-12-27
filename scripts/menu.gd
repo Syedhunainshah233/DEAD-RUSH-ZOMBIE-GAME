@@ -30,6 +30,7 @@ var _kit := ""
 var _area := ""
 var _tone := Color.WHITE
 var _hit := false
+var _ready_at := 0.0                 # is waqt se pehle level ke card nahi dabte
 
 
 func _ready() -> void:
@@ -59,6 +60,7 @@ func scene(kit: String, area: String, tone: Color) -> void:
 func show_levels() -> void:
 	levels = true
 	settings = false
+	_ready_at = _t + 0.35
 	_pick = Game.stage
 	_peek = []
 	for i in Game.LEVELS:
@@ -122,11 +124,11 @@ func _input(e: InputEvent) -> void:
 			Sfx.ui("tick", -12.0)
 			if _over in ITEMS:
 				_sel = ITEMS.find(_over)
-			elif _over.begins_with("level"):
-				_pick = int(_over.substr(5))
+			elif _card(_over) >= 0:
+				_pick = _card(_over)
 	elif e is InputEventScreenTouch and e.pressed:
 		var n := _at(e.position)
-		if n != "":
+		if n != "" and not (e.double_tap and _card(n) >= 0):      # LEVELS par double click ka doosra click card na khole
 			get_viewport().set_input_as_handled()
 			_press(n)
 	elif e is InputEventKey and e.pressed and not e.echo:
@@ -171,9 +173,17 @@ func _at(p: Vector2) -> String:
 	return ""
 
 
+## "level0" .. "level5" = card ka number, baqi sab ("levels" button bhi) = -1
+func _card(n: String) -> int:
+	var k := n.trim_prefix("level")
+	return int(k) if k != n and k.is_valid_int() else -1
+
+
 func _press(n: String) -> void:
-	if n.length() == 6 and n.begins_with("level"):
-		_pick = int(n.substr(5))
+	if _card(n) >= 0:
+		if _t < _ready_at:
+			return
+		_pick = _card(n)
 		if _pick < Game.open and _pick < Game.LEVELS:
 			Sfx.ui("ui_click", -4.0)
 			level.emit(_pick)
