@@ -14,7 +14,9 @@ Without signing secrets the files are signed with the public test key in `ci/` a
 To sign automatically, add these repository secrets (Settings > Secrets and variables > Actions): `DEADRUSH_KEYSTORE_BASE64`, `DEADRUSH_KEY_ALIAS`, `DEADRUSH_KEYSTORE_PASSWORD`. Never commit the private keystore.
 
 ## Ads
-Everything is in `scripts/ads.gd`: which ad comes where, and the Google rules that must stay as they are. On a PC there are no ads.
+Everything is in `scripts/ads.gd`: which ad comes where, and the rules that must stay as they are. On a PC there are no ads.
+
+START, DRIVE and DRIVE AGAIN show one full-screen ad every time, then the match starts. With `AD_BEFORE_MATCH = false` the same ad comes after the match instead, before the result page. Check the Google Play Ads policy before a store release.
 
 ## Run it on a PC
 Import `project.godot` in Godot 4.8 and press F5.

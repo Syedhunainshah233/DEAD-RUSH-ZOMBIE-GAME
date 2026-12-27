@@ -3,16 +3,18 @@ extends CanvasLayer
 ##
 ##   Home screen .............. banner (oopar daayen, buttons se door)
 ##   App khulna / wapas aana .. app open, loading screen par
-##   Match khatam ............. interstitial, NATEEJE SE PEHLE (Ads.between)
-##   Checkpoint ............... interstitial, garage khulne se pehle (Ads.between)
+##   START, DRIVE, DRIVE AGAIN  interstitial, HAR BAR, phir match (Ads.before_match)
+##   Checkpoint ............... interstitial, garage khulne se pehle (Ads.checkpoint)
 ##   Nateeja .................. native ad, aur "DOUBLE MONEY" (rewarded interstitial, khiladi khud dabaye)
 ##   Garage ................... "FREE CASH" (rewarded, khiladi khud dabaye)
 ##
-## GOOGLE KE USOOL, in ko mat todna:
-##   - START ya DRIVE dabane par, yani match ke shuru mein, poori screen ka ad MANA hai (Google Play "Ads" policy).
+## MATCH SE PEHLE WALA AD: SyedTechdevelopers ka faisla (27 Dec 2026). Google Play ki "Ads" policy level ke shuru wale poori screen ke ad par sakht hai.
+## Masla ho to AD_BEFORE_MATCH = false: phir yehi ad match khatam hone par, nateeje se pehle aata hai.
+##
+## GOOGLE KE BAQI USOOL, in ko mat todna:
 ##   - Chalte match mein koi ad nahi (playing = true).
-##   - Ad se pehle "PLEASE WAIT" aur khaali ungliyan: khiladi GAS dabate dabate ad par click na kar de.
-##   - Do poori screen ke ads ek ke baad ek nahi (GAP). Inaam wala ad sirf khiladi ki marzi se.
+##   - Ad se pehle parda aur khaali ungliyan: khiladi GAS dabate dabate ad par click na kar de.
+##   - Inaam wala ad sirf khiladi ki marzi se.
 ##   - Apne ads par khud kabhi click mat karna: AdMob account band ho sakta hai.
 
 const IDS := {
@@ -35,11 +37,14 @@ const SAMPLE_IDS := {
 }
 const FULL := ["open", "interstitial", "rewarded", "bonus"]
 const MAX_AGE := 3000.0              # itne second purana ad phenk kar naya
-const GAP := 60.0                    # match ke baad wale do ads ke darmiyan kam se kam itne second
-const GAP_CHECK := 25.0              # checkpoint: ek dafa hi aata hai, is liye kam
-const CALM := 2                      # pehle itne match bilkul bagair ads ke
+const AD_BEFORE_MATCH := true        # true: START / DRIVE ke har click par ad. false: match khatam hone par
+const GAP := 60.0                    # app open aur match ke baad wale ad se pehle kam se kam itne second
+const GAP_CHECK := 25.0              # checkpoint
+const CALM := 2                      # pehle itne match app khulne par ad nahi
 const AWAY := 30.0                   # itne second bahar reh kar aaye to app open
 const WAIT := 1.3                    # "PLEASE WAIT" kitni der
+const HOLD := 0.5                    # START / DRIVE ke baad ad se pehle parda kitni der
+const PATIENCE := 6.0                # ad abhi load ho raha ho to itne second tak intezar, phir match
 const FREE_EVERY := 180.0            # FREE CASH kitni der baad dobara
 const POLICY := "https://syedhunainshah233.github.io/dead-rush/privacy.html"
 const TERMS := "https://syedhunainshah233.github.io/dead-rush/terms.html"
@@ -202,9 +207,44 @@ func can(kind: String) -> bool:
 
 
 # ------------------------------------------------------------- KHUD CHALNE WALE ADS
-## Match khatam (check = false) ya checkpoint (check = true). Ad na ho to foran wapas: game kabhi ruki nahi rehti
-func between(check := false) -> void:
-	if busy or playing or not (live or fake) or Game.runs <= CALM or now() - _last < (GAP_CHECK if check else GAP) or not can("interstitial"):
+## START, DRIVE ya DRIVE AGAIN: har bar 1 ad, phir match. Net band ho ya Google ke paas ad na ho to match foran shuru, game kabhi ruki nahi rehti
+func before_match() -> void:
+	if not AD_BEFORE_MATCH or busy or playing or not (live or fake):
+		return
+	busy = true
+	var t := now()
+	var most := PATIENCE if _ids == IDS else 45.0      # emulator bohat dheema hai
+	_load("interstitial")
+	if not can("interstitial"):
+		_curtain("LOADING")
+	while now() - t < most and not can("interstitial") and (not _up or _loading.get("interstitial", false)):
+		await get_tree().process_frame
+	if can("interstitial"):
+		t = now()
+		_curtain("AD, THEN YOUR MATCH STARTS")
+		while now() - t < HOLD or (not _fingers.is_empty() and now() - t < PATIENCE):
+			await get_tree().process_frame
+		await _show("interstitial")
+	else:
+		_say("match bagair ad ke: ad nahi mila")
+	busy = false
+	_curtain("")
+
+
+## Sirf jab AD_BEFORE_MATCH band ho: match khatam, nateeje se pehle
+func after_match() -> void:
+	if not AD_BEFORE_MATCH and now() - _last >= GAP:
+		await _between()
+
+
+## Checkpoint par garage khulne se pehle
+func checkpoint() -> void:
+	if now() - _last >= GAP_CHECK:
+		await _between()
+
+
+func _between() -> void:
+	if busy or playing or not (live or fake) or not can("interstitial"):
 		return
 	await _please_wait()
 	await _show("interstitial")

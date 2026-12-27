@@ -51,29 +51,34 @@ ad_close() {
   done
   shot "$1_stuck"; echo "AD NOT CLOSED: $1" | tee -a shots/alive.txt
 }
-# 1. first launch: no ad on the way in, home page with the banner, then a match
+# START: one ad, then the match
+play() { tap 164 649; sleep 2; ad_wait "$1" 60 && ad_close "$1"; sleep 4; }
+# 1. first launch: no ad on the way in, home page with the banner, then START, an ad and a match
 run; sleep 14; shot a1_open; sleep 14; shot a2_home; alive "home page"; mem home
-tap 164 649; sleep 6; shot a3_match; hold 952 890 9000 & sleep 6; shot a4_driving; wait $!; sleep 1; hold 952 890 14000; sleep 6; shot a5_result; alive "first match"
+play a3_start_ad; shot a3_match; hold 952 890 9000 & sleep 6; shot a4_driving; wait $!; sleep 1; hold 952 890 14000; sleep 6; shot a5_result; alive "first match"
 note "first launch and match"
-# 2. later launch on level 5: app open ad, home page, level cards, match, ad, result with the native ad
+# 2. later launch on level 5: app open ad, home page, level cards, START, ad, match, result, DRIVE AGAIN, ad, match
 save '{"v":5,"money":900000,"runs":7,"stage":4,"open":5,"cars":5,"levels":[{},{},{},{},{"best":1300,"checkpoints":1,"start":0,"car":4}],"mute":false,"rich":true}'
 run; sleep 8; ad_wait b1_app_open 50 && ad_close b1_app_open; sleep 6; shot b2_home; alive "second launch"; mem home5
 tap 140 776; sleep 3; shot b3_levels; ADB shell input keyevent 4; sleep 3
-tap 164 649; sleep 5; hold 952 890 45000; shot b4_level5; mem level5
-ad_wait b5_match_end 70 && ad_close b5_match_end; sleep 4; shot b6_result; sleep 5; shot b7_result; alive "match, ad, result"
+play b4_start_ad; hold 952 890 45000; shot b4_level5; mem level5
+sleep 40; shot b6_result; if ad_on; then echo "AD WHERE NONE BELONGS" | tee -a shots/alive.txt; fi; alive "ad, match, result"
+tap 592 866; sleep 2; ad_wait b7_again_ad 60 && ad_close b7_again_ad; sleep 4; shot b8_again; alive "drive again, ad, match"
+ADB shell input keyevent 4; sleep 2; shot b9_pause; tap 442 600; sleep 4
 note "level 5, ads"
-# 3. garage and its rewarded ad
-ADB shell input keyevent 4; sleep 4; shot c1_garage; tap 547 231
+# 3. garage and its rewarded ad, then DRIVE
+shot c1_garage; tap 547 231
 if ad_wait c2_reward 20; then sleep 35; shot c3_reward; ad_close c2_reward; fi; sleep 4; shot c4_garage; alive "garage"
+tap 810 911; sleep 2; ad_wait c5_drive_ad 60 && ad_close c5_drive_ad; sleep 4; shot c6_drive; alive "drive from the garage"
 note "garage"
 # 4. no internet: the game must still open and play
 ADB shell am force-stop $PKG; ADB shell svc wifi disable; ADB shell svc data disable; sleep 3
-run; sleep 16; shot d1_offline; tap 164 649; sleep 5; shot d2_offline; alive "no internet"
+run; sleep 16; shot d1_offline; tap 164 649; sleep 9; shot d2_offline; alive "no internet"
 ADB shell svc wifi enable; ADB shell svc data enable
 # 5. every level opens
 for l in 0 1 2 3; do
   save "{\"v\":5,\"money\":5000,\"runs\":1,\"stage\":$l,\"open\":5,\"cars\":5,\"levels\":[],\"mute\":false,\"rich\":true}"
-  run; sleep 13; tap 164 649; sleep 5; hold 952 890 6000; shot e$((l + 1))_level; mem level$((l + 1)); alive "level $((l + 1))"
+  run; sleep 13; play e$((l + 1))_ad; hold 952 890 6000; shot e$((l + 1))_level; mem level$((l + 1)); alive "level $((l + 1))"
 done
 note "levels"
 ADB emu kill || true

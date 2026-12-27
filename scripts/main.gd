@@ -141,14 +141,14 @@ func _ready() -> void:
 	ui.add_child(hud)
 	garage = Garage.new()
 	ui.add_child(garage)
-	garage.drive.connect(start_run)
+	garage.drive.connect(_play)
 	garage.menu.connect(open_menu)
 	menu = Menu.new()
 	ui.add_child(menu)
-	menu.start.connect(start_run)
+	menu.start.connect(_play)
 	menu.garage.connect(open_garage)
 	hud.menu.connect(open_menu)
-	hud.retry.connect(start_run)
+	hud.retry.connect(_play)
 	hud.garage.connect(open_garage)
 	hud.pause.connect(func() -> void: _set_pause(true))
 	hud.resume.connect(func() -> void: _set_pause(false))
@@ -314,6 +314,16 @@ func _demo_step(delta: float) -> void:
 		_scene()
 
 
+## START, DRIVE, DRIVE AGAIN aur RESTART: phone par pehle 1 ad, phir match
+func _play() -> void:
+	if Ads.busy:
+		return
+	Ads.playing = false
+	Ads.native_off()
+	await Ads.before_match()
+	start_run()
+
+
 func start_run() -> void:
 	Ads.playing = true
 	Ads.native_off()
@@ -442,12 +452,12 @@ func _process(real: float) -> void:
 			_show_result()
 
 
-## Nateeja. Phone par is se pehle ek ad: match khatam ho chuka, khiladi kuch daba nahi raha (Google ka usool)
+## Nateeja
 func _show_result() -> void:
 	var r := _result
 	_result = {}
 	_still = true
-	await Ads.between()
+	await Ads.after_match()
 	_still = false
 	hud.show_result(r)
 	Sfx.ui("win" if r.win else "lose", -4.0)
@@ -649,7 +659,7 @@ func _station(delta: float) -> void:
 		Ads.playing = false
 		_still = true
 		Sfx.quiet()
-		await Ads.between(true)              # checkpoint: garage khulne se pehle ek ad
+		await Ads.checkpoint()              # checkpoint: garage khulne se pehle ek ad
 		_still = false
 		open_garage()
 
