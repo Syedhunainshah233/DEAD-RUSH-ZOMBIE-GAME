@@ -16,7 +16,7 @@ To sign automatically, add these repository secrets (Settings > Secrets and vari
 ## Ads
 Everything is in `scripts/ads.gd`: which ad comes where, and the rules that must stay as they are. On a PC there are no ads.
 
-START, DRIVE and DRIVE AGAIN show one full-screen ad every time, then the match starts. With `AD_BEFORE_MATCH = false` the same ad comes after the match instead, before the result page. Check the Google Play Ads policy before a store release.
+Leaving the result page (DRIVE AGAIN, GARAGE, NEXT LEVEL, menu or BACK) shows one full-screen ad every time. START, DRIVE and RESTART start the match at once: the Google Play Ads policy does not allow a full-screen ad at the beginning of a level. With `AD_BEFORE_MATCH = true` the ad moves back to START and DRIVE.
 
 ## Run it on a PC
 Import `project.godot` in Godot 4.8 and press F5.

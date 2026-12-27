@@ -3,13 +3,14 @@ extends CanvasLayer
 ##
 ##   Home screen .............. banner (oopar daayen, buttons se door)
 ##   App khulna / wapas aana .. app open, loading screen par
-##   START, DRIVE, DRIVE AGAIN  interstitial, HAR BAR, phir match (Ads.before_match)
+##   Result page ke baad ...... interstitial, HAR BAR: DRIVE AGAIN, GARAGE, NEXT LEVEL, MENU ya BACK dabane par (Ads.after_result)
+##   START, DRIVE, RESTART .... koi ad nahi, match foran
 ##   Checkpoint ............... interstitial, garage khulne se pehle (Ads.checkpoint)
 ##   Nateeja .................. native ad, aur "DOUBLE MONEY" (rewarded interstitial, khiladi khud dabaye)
 ##   Garage ................... "FREE CASH" (rewarded, khiladi khud dabaye)
 ##
-## MATCH SE PEHLE WALA AD: SyedTechdevelopers ka faisla (27 Dec 2026). Google Play ki "Ads" policy level ke shuru wale poori screen ke ad par sakht hai.
-## Masla ho to AD_BEFORE_MATCH = false: phir yehi ad match khatam hone par, nateeje se pehle aata hai.
+## RESULT PAGE KE BAAD WALA AD: SyedTechdevelopers ka faisla (27 Dec 2026, version 3.1.2). Google Play ki "Ads" policy level ke shuru mein poori screen ka ad mana karti hai,
+## aur score screen ke baad wale ad ki misaal deti hai. AD_BEFORE_MATCH = true par yehi ad wapas START / DRIVE ke click par aa jata hai (3.1.1 jaisa).
 ##
 ## GOOGLE KE BAQI USOOL, in ko mat todna:
 ##   - Chalte match mein koi ad nahi (playing = true).
@@ -37,7 +38,7 @@ const SAMPLE_IDS := {
 }
 const FULL := ["open", "interstitial", "rewarded", "bonus"]
 const MAX_AGE := 3000.0              # itne second purana ad phenk kar naya
-const AD_BEFORE_MATCH := true        # true: START / DRIVE ke har click par ad. false: match khatam hone par
+const AD_BEFORE_MATCH := false       # true: START / DRIVE ke har click par ad. false: result page ka button dabane par ad
 const GAP := 60.0                    # app open aur match ke baad wale ad se pehle kam se kam itne second
 const GAP_CHECK := 25.0              # checkpoint
 const CALM := 2                      # pehle itne match app khulne par ad nahi
@@ -208,9 +209,21 @@ func can(kind: String) -> bool:
 
 
 # ------------------------------------------------------------- KHUD CHALNE WALE ADS
-## START, DRIVE ya DRIVE AGAIN: har bar 1 ad, phir match. Net band ho ya Google ke paas ad na ho to match foran shuru, game kabhi ruki nahi rehti
+## Sirf jab AD_BEFORE_MATCH = true ho: START, DRIVE ya DRIVE AGAIN par 1 ad, phir match
 func before_match() -> void:
-	if not AD_BEFORE_MATCH or busy or playing or not (live or fake):
+	if AD_BEFORE_MATCH:
+		await _always("AD, THEN YOUR MATCH STARTS")
+
+
+## Result page ka button dabane par: har bar 1 ad, phir garage ya agla match
+func after_result() -> void:
+	if not AD_BEFORE_MATCH:
+		await _always("AD, THEN YOU CONTINUE")
+
+
+## 1 ad. Net band ho ya Google ke paas ad na ho to game foran aage chalti hai, kabhi ruki nahi rehti
+func _always(text: String) -> void:
+	if busy or playing or not (live or fake):
 		return
 	busy = true
 	var t := now()
@@ -222,20 +235,14 @@ func before_match() -> void:
 		await get_tree().process_frame
 	if can("interstitial"):
 		t = now()
-		_curtain("AD, THEN YOUR MATCH STARTS")
+		_curtain(text)
 		while now() - t < HOLD or (not _fingers.is_empty() and now() - t < PATIENCE):
 			await get_tree().process_frame
 		await _show("interstitial")
 	else:
-		_say("match bagair ad ke: ad nahi mila")
+		_say("ad nahi mila, game aage chali")
 	busy = false
 	_curtain("")
-
-
-## Sirf jab AD_BEFORE_MATCH band ho: match khatam, nateeje se pehle
-func after_match() -> void:
-	if not AD_BEFORE_MATCH and now() - _last >= GAP:
-		await _between()
 
 
 ## Checkpoint par garage khulne se pehle

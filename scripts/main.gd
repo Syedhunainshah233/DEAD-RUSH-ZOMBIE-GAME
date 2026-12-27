@@ -150,9 +150,9 @@ func _ready() -> void:
 	ui.add_child(menu)
 	menu.start.connect(_play)
 	menu.garage.connect(open_garage)
-	hud.menu.connect(open_menu)
-	hud.retry.connect(_play)
-	hud.garage.connect(open_garage)
+	hud.menu.connect(_leave.bind(open_menu))
+	hud.retry.connect(_leave.bind(_play))
+	hud.garage.connect(_leave.bind(open_garage))
 	hud.pause.connect(func() -> void: _set_pause(true))
 	hud.resume.connect(func() -> void: _set_pause(false))
 	horde.killed.connect(_on_kill)
@@ -167,7 +167,7 @@ func _ready() -> void:
 	car.hit_hard.connect(_on_hit)
 	car.splashed.connect(_on_splash)
 	car.part_lost.connect(_on_part)
-	hud.next.connect(func() -> void: open_level(Game.stage + 1, "garage"))
+	hud.next.connect(_leave.bind(func() -> void: open_level(Game.stage + 1, "garage")))
 	menu.level.connect(func(i: int) -> void: open_level(i, "garage"))
 	garage.levels.connect(_open_levels)
 	var go := Game.go
@@ -219,7 +219,7 @@ func _notification(what: int) -> void:
 		if state == RUN:
 			_set_pause(not paused)
 		elif state == OVER:
-			open_garage()
+			_leave(open_garage)
 		elif state == GARAGE:
 			open_menu()
 		elif state == MENU and not menu.back():      # station aur safe zone ke manzar mein BACK kuch nahi karta
@@ -317,7 +317,7 @@ func _demo_step(delta: float) -> void:
 		_scene()
 
 
-## START, DRIVE, DRIVE AGAIN aur RESTART: phone par pehle 1 ad, phir match
+## START, DRIVE, DRIVE AGAIN aur RESTART
 func _play() -> void:
 	if Ads.busy:
 		return
@@ -325,6 +325,16 @@ func _play() -> void:
 	Ads.native_off()
 	await Ads.before_match()
 	start_run()
+
+
+## Result page se nikalna (GARAGE, DRIVE AGAIN, NEXT LEVEL, MENU, BACK): pehle 1 ad. Pause wale menu se nikalne par koi ad nahi
+func _leave(go: Callable) -> void:
+	if Ads.busy:
+		return
+	if state == OVER and hud.mode == "result":
+		Ads.native_off()
+		await Ads.after_result()
+	go.call()
 
 
 func start_run() -> void:
@@ -459,9 +469,6 @@ func _process(real: float) -> void:
 func _show_result() -> void:
 	var r := _result
 	_result = {}
-	_still = true
-	await Ads.after_match()
-	_still = false
 	hud.show_result(r)
 	Sfx.ui("win" if r.win else "lose", -4.0)
 
