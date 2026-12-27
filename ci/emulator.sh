@@ -40,17 +40,31 @@ alive() { if ADB shell dumpsys window | grep -q "Not Responding"; then echo "NOT
 hold() { ADB shell input swipe $(( W * $1 / 1000 )) $(( H * $2 / 1000 )) $(( W * $1 / 1000 + 2 )) $(( H * $2 / 1000 )) $3; }
 save() { ADB shell am force-stop $PKG; echo "$1" > save.json; ADB push save.json /data/local/tmp/save.json; ADB shell "run-as $PKG sh -c 'cat /data/local/tmp/save.json > files/save_v2.json'"; rm save.json; }
 mem() { ADB shell dumpsys meminfo $PKG | grep -E "TOTAL PSS|Graphics:|Native Heap:|GL mtrack" | head -4 | sed "s/^/$1 /" | tee -a shots/mem.txt; }
+# an ad is a screen of its own, so the phone itself can tell when one is open
+ad_on() { ADB shell dumpsys activity activities | grep -E "ResumedActivity" | grep -q AdActivity; }
+ad_wait() { for _ in $(seq $(( $2 / 2 ))); do if ad_on; then sleep 4; shot "$1"; echo "AD SHOWN: $1" | tee -a shots/alive.txt; return 0; fi; sleep 2; done; shot "$1"; echo "NO AD: $1" | tee -a shots/alive.txt; return 1; }
+ad_close() {
+  for i in 1 2 3 4 5 6 7 8 9; do
+    ad_on || { echo "AD CLOSED: $1" | tee -a shots/alive.txt; return; }
+    case $(( i % 3 )) in 1) ADB shell input keyevent 4;; 2) tap 975 57;; 0) tap 25 57;; esac
+    sleep 4
+  done
+  shot "$1_stuck"; echo "AD NOT CLOSED: $1" | tee -a shots/alive.txt
+}
 # 1. first launch: no ad on the way in, home page with the banner, then a match
 run; sleep 14; shot a1_open; sleep 14; shot a2_home; alive "home page"; mem home
 tap 164 649; sleep 6; shot a3_match; hold 952 890 9000 & sleep 6; shot a4_driving; wait $!; sleep 1; hold 952 890 14000; sleep 6; shot a5_result; alive "first match"
 note "first launch and match"
-# 2. later launch on level 5: app open ad, home page, match, ad, result with the native ad
+# 2. later launch on level 5: app open ad, home page, level cards, match, ad, result with the native ad
 save '{"v":5,"money":900000,"runs":7,"stage":4,"open":5,"cars":5,"levels":[{},{},{},{},{"best":1300,"checkpoints":1,"start":0,"car":4}],"mute":false,"rich":true}'
-run; sleep 9; shot b1_open; sleep 6; shot b2_open; tap 975 57; sleep 2; tap 60 60; sleep 6; shot b3_home; alive "second launch"; mem home5
-tap 164 649; sleep 5; hold 952 890 26000; shot b4_level5; mem level5; sleep 5; shot b5_ad; sleep 7; shot b6_ad; tap 975 57; sleep 2; tap 60 60; sleep 5; shot b7_result; sleep 4; shot b8_result; alive "match, ad, result"
+run; sleep 8; ad_wait b1_app_open 50 && ad_close b1_app_open; sleep 6; shot b2_home; alive "second launch"; mem home5
+tap 140 776; sleep 3; shot b3_levels; ADB shell input keyevent 4; sleep 3
+tap 164 649; sleep 5; hold 952 890 45000; shot b4_level5; mem level5
+ad_wait b5_match_end 70 && ad_close b5_match_end; sleep 4; shot b6_result; sleep 5; shot b7_result; alive "match, ad, result"
 note "level 5, ads"
 # 3. garage and its rewarded ad
-tap 210 865; sleep 4; shot c1_garage; tap 547 186; sleep 14; shot c2_reward; sleep 24; shot c3_reward; tap 975 57; sleep 4; tap 60 60; sleep 4; shot c4_garage; alive "garage"
+ADB shell input keyevent 4; sleep 4; shot c1_garage; tap 547 231
+if ad_wait c2_reward 20; then sleep 35; shot c3_reward; ad_close c2_reward; fi; sleep 4; shot c4_garage; alive "garage"
 note "garage"
 # 4. no internet: the game must still open and play
 ADB shell am force-stop $PKG; ADB shell svc wifi disable; ADB shell svc data disable; sleep 3

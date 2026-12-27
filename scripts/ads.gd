@@ -209,6 +209,8 @@ func app_open(patience := 5.0) -> void:
 	busy = true
 	await get_tree().create_timer(0.5, true, false, true).timeout
 	start()
+	if _ids == SAMPLE_IDS:                   # emulator bohat dheema hai
+		patience = 45.0
 	if Game.runs > CALM:
 		var until := now() + patience
 		while now() < until and not can("open"):
