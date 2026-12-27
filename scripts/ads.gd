@@ -31,6 +31,7 @@ const SAMPLE_IDS := {
 	"bonus": "ca-app-pub-3940256099942544/5354046379",
 	"rewarded": "ca-app-pub-3940256099942544/5224354917",
 	"native": "ca-app-pub-3940256099942544/2247696110",
+	"native_video": "ca-app-pub-3940256099942544/1044960115",
 }
 const FULL := ["open", "interstitial", "rewarded", "bonus"]
 const MAX_AGE := 3000.0              # itne second purana ad phenk kar naya
@@ -72,6 +73,7 @@ var _native: NativeOverlayAd
 var _native_ok := false
 var _native_drawn := false
 var _native_on := false
+var _native_tries := 0
 
 
 func _ready() -> void:
@@ -402,8 +404,10 @@ func _load_native() -> void:
 	if not live or not _up or _native != null or _loading.get("native", false):
 		return
 	_loading.native = true
-	_say("native manga")
-	NativeOverlayAd.load(_ids.native, AdRequest.new(), NativeAdOptions.new(), func(ad: NativeOverlayAd, e: LoadAdError) -> void:
+	_native_tries += 1                       # emulator: Google ka namoona kabhi khaali aata hai, to doosra namoona
+	var id: String = _ids.native if _native_tries % 2 == 1 or not _ids.has("native_video") else _ids.native_video
+	_say("native manga " + id.right(10))
+	NativeOverlayAd.load(id, AdRequest.new(), NativeAdOptions.new(), func(ad: NativeOverlayAd, e: LoadAdError) -> void:
 		_loading.native = false
 		_say("native mila" if ad else "native nahi mila: " + (e.message if e else "?"))
 		if ad == null:
