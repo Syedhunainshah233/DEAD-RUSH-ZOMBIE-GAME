@@ -1,0 +1,21 @@
+home          Native Heap:   130480                         131772
+home             Graphics:        0                              0
+home            TOTAL PSS:   311465            TOTAL RSS:   449844       TOTAL SWAP PSS:      180
+home5          Native Heap:   130968                         132256
+home5             Graphics:        0                              0
+home5            TOTAL PSS:   310893            TOTAL RSS:   454296       TOTAL SWAP PSS:      176
+level5          Native Heap:   161296                         162584
+level5             Graphics:        0                              0
+level5            TOTAL PSS:   347444            TOTAL RSS:   491220       TOTAL SWAP PSS:       85
+level1          Native Heap:   135200                         136488
+level1             Graphics:        0                              0
+level1            TOTAL PSS:   332461            TOTAL RSS:   467404       TOTAL SWAP PSS:      379
+level2          Native Heap:   135284                         136572
+level2             Graphics:        0                              0
+level2            TOTAL PSS:   326046            TOTAL RSS:   460964       TOTAL SWAP PSS:      379
+level3          Native Heap:   134688                         135976
+level3             Graphics:        0                              0
+level3            TOTAL PSS:   334623            TOTAL RSS:   469612       TOTAL SWAP PSS:      379
+level4          Native Heap:   134584                         135872
+level4             Graphics:        0                              0
+level4            TOTAL PSS:   321485            TOTAL RSS:   456188       TOTAL SWAP PSS:      390

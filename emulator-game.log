@@ -1,0 +1,870 @@
+== first launch and match
+12-27 14:18:48.324  4185  4185 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 14:18:48.346  4185  4185 I AndroidRuntime: Using default boot image
+12-27 14:18:48.346  4185  4185 I AndroidRuntime: Leaving lock profiling enabled
+12-27 14:18:48.668  4185  4185 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-27 14:18:49.189   536  1883 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} with LAUNCH_SINGLE_INSTANCE_PER_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 14:18:49.190   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@450e7c0 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=50578 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@b8f5cf9} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{bf4a43e com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:18:49.263   536   565 I ActivityManager: Start proc 4260:com.syedtechdevelopers.deadrushzombiegame/u0a192 for next-top-activity {com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:18:49.337  4185  4185 I AndroidRuntime: VM exiting with result code 0.
+12-27 14:18:49.854   536   553 V WindowManager: Sent Transition #7 createdAt=12-27 14:18:48.811 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=50578 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9162d6d Task{7d6f9a6 #8 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{f96bda2 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:18:52.606  4260  4260 D GodotActivity: Project command line parameters: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:18:52.614  4260  4260 D GodotActivity: Launch intent Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } with parameters []
+12-27 14:18:52.628  4260  4260 V GodotActivity: Creating new Godot fragment instance.
+12-27 14:18:52.821  4260  4260 V Godot   : Initializing Godot plugin registry
+12-27 14:18:52.848  4260  4260 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-27 14:18:52.858  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMob
+12-27 14:18:52.859  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMob
+12-27 14:18:52.861  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:18:52.862  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:18:52.862  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUnityAds
+12-27 14:18:52.862  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUnityAds
+12-27 14:18:52.862  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:18:52.863  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:18:52.864  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:18:52.865  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:18:52.866  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:18:52.867  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:18:52.869  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:18:52.869  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:18:52.869  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdSize
+12-27 14:18:52.870  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdSize
+12-27 14:18:52.870  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdView
+12-27 14:18:52.870  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdView
+12-27 14:18:52.871  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:18:52.872  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:18:52.872  4260  4260 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:18:52.874  4260  4260 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:18:52.874  4260  4260 V Godot   : InitEngine with params: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:18:52.892  4260  4260 V Godot   : Godot native layer initialization completed: true
+12-27 14:18:52.892  4260  4260 V Godot   : Setting up native layer with params: [--xr-mode, off, --fullscreen]
+12-27 14:18:52.942  4260  4260 V Godot   : Godot native layer setup completed
+12-27 14:18:52.943  4260  4260 V Godot   : OnInitRenderView: GodotFragment{16d4913} (ac33fe98-5a38-469c-87d1-a0e62d99bca7 id=0x7f0800a7)
+12-27 14:18:52.970  4260  4260 D Godot   : Render view should be transparent: false
+12-27 14:18:52.972  4260  4260 D Godot   : renderingDevice: opengl3 (ProjectSettings)
+12-27 14:18:52.972  4260  4260 D Godot   : 			renderer: gl_compatibility (ProjectSettings)
+12-27 14:18:52.999  4260  4260 V Godot   : OnStart: GodotFragment{16d4913} (ac33fe98-5a38-469c-87d1-a0e62d99bca7 id=0x7f0800a7)
+12-27 14:18:53.003  4260  4260 V Godot   : OnResume: GodotFragment{16d4913} (ac33fe98-5a38-469c-87d1-a0e62d99bca7 id=0x7f0800a7)
+12-27 14:18:53.057   536   937 D CoreBackPreview: Window{eea00cb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@50dfb9f, mPriority=0, mIsAnimationCallback=false}
+12-27 14:18:53.244  4260  4373 I godot   : Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+12-27 14:18:53.453   536   553 I ActivityTaskManager: Displayed com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher for user 0: +4s692ms
+12-27 14:18:54.208  4260  4376 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[GodotAppLauncher]#1) as ready
+12-27 14:18:54.208  4260  4376 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[GodotAppLauncher]#2) as ready
+12-27 14:18:54.210  4260  4376 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher]#0) as ready
+12-27 14:18:54.726  4260  4373 I godot   : 1: 
+12-27 14:18:54.726  4260  4373 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+12-27 14:18:54.726  4260  4373 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+12-27 14:18:54.726  4260  4373 E godot   : 
+12-27 14:18:54.726  4260  4373 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:275)
+12-27 14:18:54.726  4260  4373 E godot   : ERROR: Method/function failed.
+12-27 14:18:54.726  4260  4373 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:477)
+12-27 14:18:54.757  4260  4373 I godot   : 1: 
+12-27 14:18:54.757  4260  4373 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+12-27 14:18:54.757  4260  4373 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+12-27 14:18:54.757  4260  4373 E godot   : 
+12-27 14:18:54.757  4260  4373 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:275)
+12-27 14:18:54.757  4260  4373 E godot   : ERROR: Method/function failed.
+12-27 14:18:54.757  4260  4373 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:477)
+12-27 14:18:54.805  4260  4373 E godot   : WARNING: shader failed to compile, unable to bind shader.
+12-27 14:18:54.805  4260  4373 E godot   :    at: _version_bind_shader (./drivers/gles3/shader_gles3.h:217)
+12-27 14:18:54.808  4260  4373 I godot   : OpenGL API OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1) - Compatibility - Using Device: Google (Google Inc.) - Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-27 14:18:54.846  4260  4373 I godot   : 
+12-27 14:18:57.433  4260  4373 V Godot   : OnGodotSetupCompleted
+12-27 14:18:58.140  4260  4373 V Godot   : OnGodotMainLoopStarted
+12-27 14:18:58.146   536   553 I ActivityTaskManager: Fully drawn com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher: +9s388ms
+12-27 14:19:00.338  4260  4373 E godot   : ERROR: Attempting to use an uninitialized RID
+12-27 14:19:00.339  4260  4373 E godot   :    at: get_or_null (./core/templates/rid_owner.h:247)
+12-27 14:19:03.916  4260  4676 I GoogleMobileAds: GMA(BG) 2: Ad inspector enabled. Ad inspector can increase memory usage on test devices.
+12-27 14:19:03.942  4260  4676 I GoogleMobileAds: GMA(BG) 2: This RequestConfiguration is configured as a test device.
+12-27 14:19:07.307  4260  4373 I godot   : ADS 14.4: native manga 2247696110
+12-27 14:19:07.308  4260  4260 D poing-godot-admob: loading app open ad
+12-27 14:19:07.308  4260  4260 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:19:07.314  4260  4260 D poing-godot-admob: loading interstitial ad
+12-27 14:19:07.315  4260  4260 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:19:07.334  4260  4260 D poing-godot-admob: loading rewarded ad
+12-27 14:19:07.334  4260  4260 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:19:07.336  4260  4260 D poing-godot-admob: loading rewarded interstitial ad
+12-27 14:19:07.336  4260  4260 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:19:07.337  4260  4260 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:19:07.345  4260  4260 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:19:12.680  4260  4373 I godot   : ADS 19.8: native nahi mila: No fill.
+12-27 14:19:14.779  4260  4373 I godot   : ADS 21.9: interstitial mila
+12-27 14:19:18.135  4260  4373 I godot   : ADS 25.2: open mila
+12-27 14:19:19.414  4260  4373 I godot   : ADS 26.5: rewarded mila
+12-27 14:19:20.164  4260  4373 I godot   : ADS 27.3: bonus mila
+12-27 14:19:35.899   144   144 I lowmemorykiller: lmkd data connection established
+12-27 14:19:35.943   144   144 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-27 14:19:35.943   144   144 I lowmemorykiller: Properties reinitilized
+12-27 14:19:35.943  5272  5272 I lowmemorykiller: lmkd updated properties successfully
+12-27 14:19:35.943   144   144 I lowmemorykiller: lmkd data connection dropped
+12-27 14:19:35.943   144   144 I lowmemorykiller: closing lmkd data connection
+12-27 14:19:59.857  4260  4373 I godot   : ADS 67.0: native manga 1044960115
+12-27 14:19:59.858  4260  4260 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:20:01.310  4260  4373 I godot   : ADS 68.4: native nahi mila: No fill.
+12-27 14:21:12.186  4260  4373 I godot   : ADS 139.3: native manga 2247696110
+12-27 14:21:12.187  4260  4260 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:21:13.022  4260  4373 I godot   : ADS 140.1: native nahi mila: No fill.
+12-27 14:21:47.091   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@eda5f20 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=228471 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@eb670d9} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{ae65a9e com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:21:47.102  4260  4260 V Godot   : OnPause: GodotFragment{16d4913} (ac33fe98-5a38-469c-87d1-a0e62d99bca7 id=0x7f0800a7)
+12-27 14:21:47.182  4260  4675 D poing-godot-admob: Ad showed fullscreen content.
+12-27 14:21:47.365   536   553 V WindowManager: Sent Transition #9 createdAt=12-27 14:21:47.071 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=228471 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9162d6d Task{7d6f9a6 #8 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{8a7f0cd com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:21:47.417  4260  4682 D poing-godot-admob: Ad recorded an impression.
+12-27 14:21:57.209  4260  4675 D poing-godot-admob: Ad dismissed fullscreen content.
+12-27 14:21:57.230  4260  4373 D poing-godot-admob: DESTROYING PoingGodotAdMobInterstitialAd
+12-27 14:21:57.292  4260  4260 V Godot   : OnResume: GodotFragment{16d4913} (ac33fe98-5a38-469c-87d1-a0e62d99bca7 id=0x7f0800a7)
+12-27 14:21:57.297  4260  4260 D poing-godot-admob: loading interstitial ad
+12-27 14:21:57.299  4260  4260 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:21:58.522  4260  4373 I godot   : ADS 185.6: interstitial mila
+== level 5, ads
+12-27 14:23:27.626  6870  6870 D poing-godot-admob: loading rewarded ad
+12-27 14:23:27.626  6870  6870 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:23:27.632  6870  6870 D poing-godot-admob: loading rewarded interstitial ad
+12-27 14:23:27.632  6870  6870 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:23:27.635  6870  6901 I godot   : ADS 9.1: native manga 2247696110
+12-27 14:23:27.637  6870  6870 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:23:27.642  6870  6870 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:23:30.474  6870  6901 I godot   : ADS 11.9: native nahi mila: No fill.
+12-27 14:23:32.590  6870  6901 I godot   : ADS 14.0: interstitial mila
+12-27 14:23:33.141  6870  6901 I godot   : ADS 14.6: open mila
+12-27 14:23:33.180   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@225c81a TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=334562 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@b2a4f4b} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{42ecd28 com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:23:33.198  6870  6870 V Godot   : OnPause: GodotFragment{6c0c180} (bd5286b9-3b9a-48fe-a1a3-cfd46f079e4e id=0x7f0800a7)
+12-27 14:23:33.390  6870  6980 D poing-godot-admob: Ad showed fullscreen content.
+12-27 14:23:33.831   536   553 V WindowManager: Sent Transition #27 createdAt=12-27 14:23:33.166 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=334562 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ab5e2a0 Task{fd4e4b1 #11 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{4177ab2 com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:23:33.858  6870  6980 D poing-godot-admob: Ad recorded an impression.
+12-27 14:23:34.140  6870  6901 I godot   : ADS 15.6: bonus mila
+12-27 14:23:36.604  6870  6901 I godot   : ADS 18.1: rewarded mila
+12-27 14:23:42.793  6870  6979 D poing-godot-admob: Ad dismissed fullscreen content.
+12-27 14:23:42.800  6870  6870 V Godot   : OnResume: GodotFragment{6c0c180} (bd5286b9-3b9a-48fe-a1a3-cfd46f079e4e id=0x7f0800a7)
+12-27 14:23:42.812  6870  6901 D poing-godot-admob: DESTROYING PoingGodotAdMobAppOpenAd
+12-27 14:23:42.897  6870  6870 D poing-godot-admob: loading app open ad
+12-27 14:23:42.897  6870  6870 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:23:45.638  6870  6901 I godot   : ADS 27.1: open mila
+12-27 14:23:46.824   536  2385 W ActivityTaskManager: Force removing ActivityRecord{b4d5b58 u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher t11 f}}: app died, no saved state
+12-27 14:23:46.824   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@f641940 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=344136 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@4d07079} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:23:46.891   536  2532 I WindowManager: WIN DEATH: Window{1f457fb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:23:46.891   536  2532 W InputManager-JNI: Input channel object '1f457fb com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher (client)' was disposed without first being removed with the input manager!
+12-27 14:23:47.118   536   553 V WindowManager: Sent Transition #29 createdAt=12-27 14:23:46.824 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=344136 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ab5e2a0 Task{fd4e4b1 #11 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:23:47.169   536   557 W WindowManager: Failed to deliver inset control state change to w=Window{1f457fb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:23:47.379   536  2352 W WindowManager: Exception thrown during dispatchAppVisibility Window{1f457fb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:23:50.053  7157  7157 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 14:23:50.057  7157  7157 I AndroidRuntime: Using default boot image
+12-27 14:23:50.057  7157  7157 I AndroidRuntime: Leaving lock profiling enabled
+12-27 14:23:50.143  7157  7157 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-27 14:23:50.166   536  2589 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} with LAUNCH_SINGLE_INSTANCE_PER_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 14:23:50.175   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@9788013 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=351554 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@1068250} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{55a0c49 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:23:50.181   536   565 I ActivityManager: Start proc 7172:com.syedtechdevelopers.deadrushzombiegame/u0a192 for next-top-activity {com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:23:50.182  7157  7157 I AndroidRuntime: VM exiting with result code 0.
+12-27 14:23:50.440   536   553 V WindowManager: Sent Transition #31 createdAt=12-27 14:23:50.159 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=351554 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{4834618 Task{85f27ef #12 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{9d05871 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:23:51.356  7172  7172 D GodotActivity: Project command line parameters: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:23:51.356  7172  7172 D GodotActivity: Launch intent Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } with parameters []
+12-27 14:23:51.364  7172  7172 V GodotActivity: Creating new Godot fragment instance.
+12-27 14:23:51.417  7172  7172 V Godot   : Initializing Godot plugin registry
+12-27 14:23:51.431  7172  7172 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-27 14:23:51.432  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMob
+12-27 14:23:51.434  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMob
+12-27 14:23:51.434  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:23:51.435  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:23:51.435  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUnityAds
+12-27 14:23:51.436  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUnityAds
+12-27 14:23:51.436  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:23:51.437  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:23:51.437  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:23:51.438  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:23:51.439  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:23:51.440  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:23:51.440  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:23:51.441  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:23:51.441  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdSize
+12-27 14:23:51.441  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdSize
+12-27 14:23:51.441  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdView
+12-27 14:23:51.442  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdView
+12-27 14:23:51.442  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:23:51.443  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:23:51.443  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:23:51.444  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:23:51.444  7172  7172 V Godot   : InitEngine with params: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:23:51.485  7172  7172 V Godot   : Godot native layer initialization completed: true
+12-27 14:23:51.485  7172  7172 V Godot   : Setting up native layer with params: [--xr-mode, off, --fullscreen]
+12-27 14:23:51.524  7172  7172 V Godot   : Godot native layer setup completed
+12-27 14:23:51.525  7172  7172 V Godot   : OnInitRenderView: GodotFragment{49a5e08} (6b538a11-f027-4358-893a-b72378c89d55 id=0x7f0800a7)
+12-27 14:23:51.600  7172  7172 D Godot   : Render view should be transparent: false
+12-27 14:23:51.602  7172  7172 D Godot   : renderingDevice: opengl3 (ProjectSettings)
+12-27 14:23:51.602  7172  7172 D Godot   : 			renderer: gl_compatibility (ProjectSettings)
+12-27 14:23:51.638  7172  7172 V Godot   : OnStart: GodotFragment{49a5e08} (6b538a11-f027-4358-893a-b72378c89d55 id=0x7f0800a7)
+12-27 14:23:51.680  7172  7172 V Godot   : OnResume: GodotFragment{49a5e08} (6b538a11-f027-4358-893a-b72378c89d55 id=0x7f0800a7)
+12-27 14:23:51.816   536  1883 D CoreBackPreview: Window{8ce83cb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@79c1654, mPriority=0, mIsAnimationCallback=false}
+12-27 14:23:52.167  7172  7204 I godot   : Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+12-27 14:23:52.361   536   553 I ActivityTaskManager: Displayed com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher for user 0: +2s202ms
+12-27 14:23:53.093  7172  7211 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[GodotAppLauncher]#1) as ready
+12-27 14:23:53.094  7172  7211 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[GodotAppLauncher]#2) as ready
+12-27 14:23:53.094  7172  7211 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher]#0) as ready
+12-27 14:23:53.194  7172  7204 I godot   : 1: 
+12-27 14:23:53.195  7172  7204 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+12-27 14:23:53.195  7172  7204 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+12-27 14:23:53.195  7172  7204 E godot   : 
+12-27 14:23:53.195  7172  7204 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:275)
+12-27 14:23:53.195  7172  7204 E godot   : ERROR: Method/function failed.
+12-27 14:23:53.195  7172  7204 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:477)
+12-27 14:23:53.196  7172  7204 E godot   : WARNING: shader failed to compile, unable to bind shader.
+12-27 14:23:53.196  7172  7204 E godot   :    at: _version_bind_shader (./drivers/gles3/shader_gles3.h:217)
+12-27 14:23:53.202  7172  7204 I godot   : OpenGL API OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1) - Compatibility - Using Device: Google (Google Inc.) - Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-27 14:23:53.208  7172  7204 I godot   : 
+12-27 14:23:54.453  7172  7204 V Godot   : OnGodotSetupCompleted
+12-27 14:23:54.715  7172  7204 V Godot   : OnGodotMainLoopStarted
+12-27 14:23:54.715   536   553 I ActivityTaskManager: Fully drawn com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher: +4s558ms
+12-27 14:24:00.168  7172  7280 I GoogleMobileAds: GMA(BG) 2: Ad inspector enabled. Ad inspector can increase memory usage on test devices.
+12-27 14:24:00.238  7172  7280 I GoogleMobileAds: GMA(BG) 2: This RequestConfiguration is configured as a test device.
+12-27 14:24:00.526  7172  7204 I godot   : ADS 9.0: native manga 2247696110
+12-27 14:24:00.647  7172  7172 D poing-godot-admob: loading app open ad
+12-27 14:24:00.649  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:00.656  7172  7172 D poing-godot-admob: loading interstitial ad
+12-27 14:24:00.657  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:00.677  7172  7172 D poing-godot-admob: loading rewarded ad
+12-27 14:24:00.678  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:00.679  7172  7172 D poing-godot-admob: loading rewarded interstitial ad
+12-27 14:24:00.681  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:00.682  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:00.708  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:03.521  7172  7204 I godot   : ADS 12.0: native nahi mila: No fill.
+12-27 14:24:04.842  7172  7204 I godot   : ADS 13.4: interstitial mila
+12-27 14:24:06.268  7172  7204 I godot   : ADS 14.8: open mila
+12-27 14:24:06.290   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@ee56dab TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=367678 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@c5bfc08} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{24efa1 com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:06.307  7172  7172 V Godot   : OnPause: GodotFragment{49a5e08} (6b538a11-f027-4358-893a-b72378c89d55 id=0x7f0800a7)
+12-27 14:24:06.375  7172  7279 D poing-godot-admob: Ad showed fullscreen content.
+12-27 14:24:06.694   536   553 V WindowManager: Sent Transition #33 createdAt=12-27 14:24:06.284 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=367678 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{4834618 Task{85f27ef #12 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{4e0c2cb com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:06.911  7172  7282 D poing-godot-admob: Ad recorded an impression.
+12-27 14:24:09.949  7172  7204 I godot   : ADS 18.5: bonus mila
+12-27 14:24:09.949  7172  7204 I godot   : ADS 18.5: rewarded mila
+12-27 14:24:15.224  7172  7172 V Godot   : OnResume: GodotFragment{49a5e08} (6b538a11-f027-4358-893a-b72378c89d55 id=0x7f0800a7)
+12-27 14:24:15.228  7172  7282 D poing-godot-admob: Ad dismissed fullscreen content.
+12-27 14:24:15.287  7172  7204 D poing-godot-admob: DESTROYING PoingGodotAdMobAppOpenAd
+12-27 14:24:15.349  7172  7172 D poing-godot-admob: loading app open ad
+12-27 14:24:15.350  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:18.044  7172  7204 I godot   : ADS 26.6: open mila
+12-27 14:24:19.228   536   789 W ActivityTaskManager: Force removing ActivityRecord{161ccce u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher t12 f}}: app died, no saved state
+12-27 14:24:19.229   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@d7f479e TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=376571 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@937d27f} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:19.304   536  1881 I WindowManager: WIN DEATH: Window{8ce83cb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:24:19.304   536  1881 W InputManager-JNI: Input channel object '8ce83cb com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher (client)' was disposed without first being removed with the input manager!
+12-27 14:24:19.458   536   553 V WindowManager: Sent Transition #35 createdAt=12-27 14:24:19.228 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=376571 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{4834618 Task{85f27ef #12 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:19.485   536   557 W WindowManager: Failed to deliver inset control state change to w=Window{8ce83cb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:24:19.718   536  2352 W WindowManager: Exception thrown during dispatchAppVisibility Window{8ce83cb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:24:22.357  7458  7458 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 14:24:22.361  7458  7458 I AndroidRuntime: Using default boot image
+12-27 14:24:22.361  7458  7458 I AndroidRuntime: Leaving lock profiling enabled
+12-27 14:24:22.442  7458  7458 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-27 14:24:22.468   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@dee7efb TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=383857 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@a5ebb18} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{3e72971 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:22.469   536  2352 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} with LAUNCH_SINGLE_INSTANCE_PER_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 14:24:22.489   536   565 I ActivityManager: Start proc 7472:com.syedtechdevelopers.deadrushzombiegame/u0a192 for next-top-activity {com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:24:22.516  7458  7458 I AndroidRuntime: VM exiting with result code 0.
+12-27 14:24:22.737   536   553 V WindowManager: Sent Transition #37 createdAt=12-27 14:24:22.461 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=383857 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9ee8082 Task{6ecb821 #13 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{c408393 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:23.460  7472  7472 D GodotActivity: Project command line parameters: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:24:23.460  7472  7472 D GodotActivity: Launch intent Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } with parameters []
+12-27 14:24:23.473  7472  7472 V GodotActivity: Creating new Godot fragment instance.
+12-27 14:24:23.538  7472  7472 V Godot   : Initializing Godot plugin registry
+12-27 14:24:23.845  7472  7472 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-27 14:24:23.847  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMob
+12-27 14:24:23.848  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMob
+12-27 14:24:23.856  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:24:23.862  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:24:23.863  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUnityAds
+12-27 14:24:23.863  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUnityAds
+12-27 14:24:23.863  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:24:23.864  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:24:23.864  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:24:23.865  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:24:23.865  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:24:23.865  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:24:23.865  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:24:23.866  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:24:23.866  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdSize
+12-27 14:24:23.867  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdSize
+12-27 14:24:23.867  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdView
+12-27 14:24:23.867  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdView
+12-27 14:24:23.867  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:24:23.868  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:24:23.868  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:24:23.868  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:24:23.869  7472  7472 V Godot   : InitEngine with params: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:24:23.941  7472  7472 V Godot   : Godot native layer initialization completed: true
+12-27 14:24:23.941  7472  7472 V Godot   : Setting up native layer with params: [--xr-mode, off, --fullscreen]
+12-27 14:24:24.010  7472  7472 V Godot   : Godot native layer setup completed
+12-27 14:24:24.013  7472  7472 V Godot   : OnInitRenderView: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:24:24.051  7472  7472 D Godot   : Render view should be transparent: false
+12-27 14:24:24.052  7472  7472 D Godot   : renderingDevice: opengl3 (ProjectSettings)
+12-27 14:24:24.052  7472  7472 D Godot   : 			renderer: gl_compatibility (ProjectSettings)
+12-27 14:24:24.083  7472  7472 V Godot   : OnStart: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:24:24.092  7472  7472 V Godot   : OnResume: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:24:24.112   536  1881 D CoreBackPreview: Window{45f6bdb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b9f3db6, mPriority=0, mIsAnimationCallback=false}
+12-27 14:24:24.214  7472  7509 I godot   : Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+12-27 14:24:24.347   536   553 I ActivityTaskManager: Displayed com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher for user 0: +1s884ms
+12-27 14:24:25.051  7472  7509 I godot   : 1: 
+12-27 14:24:25.051  7472  7509 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+12-27 14:24:25.051  7472  7509 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+12-27 14:24:25.051  7472  7509 E godot   : 
+12-27 14:24:25.051  7472  7509 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:275)
+12-27 14:24:25.051  7472  7509 E godot   : ERROR: Method/function failed.
+12-27 14:24:25.051  7472  7509 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:477)
+12-27 14:24:25.051  7472  7509 E godot   : WARNING: shader failed to compile, unable to bind shader.
+12-27 14:24:25.051  7472  7509 E godot   :    at: _version_bind_shader (./drivers/gles3/shader_gles3.h:217)
+12-27 14:24:25.056  7472  7509 I godot   : OpenGL API OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1) - Compatibility - Using Device: Google (Google Inc.) - Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-27 14:24:25.066  7472  7509 I godot   : 
+12-27 14:24:25.201  7472  7512 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[GodotAppLauncher]#1) as ready
+12-27 14:24:25.202  7472  7512 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[GodotAppLauncher]#2) as ready
+12-27 14:24:25.204  7472  7512 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher]#0) as ready
+12-27 14:24:26.314  7472  7509 V Godot   : OnGodotSetupCompleted
+12-27 14:24:26.588  7472  7509 V Godot   : OnGodotMainLoopStarted
+12-27 14:24:26.589   536   553 I ActivityTaskManager: Fully drawn com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher: +4s130ms
+12-27 14:24:31.838  7472  7582 I GoogleMobileAds: GMA(BG) 2: Ad inspector enabled. Ad inspector can increase memory usage on test devices.
+12-27 14:24:31.875  7472  7582 I GoogleMobileAds: GMA(BG) 2: This RequestConfiguration is configured as a test device.
+12-27 14:24:32.304  7472  7472 D poing-godot-admob: loading app open ad
+12-27 14:24:32.305  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:32.309  7472  7472 D poing-godot-admob: loading interstitial ad
+12-27 14:24:32.309  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:32.317  7472  7472 D poing-godot-admob: loading rewarded ad
+12-27 14:24:32.317  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:32.351  7472  7509 I godot   : ADS 8.4: native manga 2247696110
+12-27 14:24:32.355  7472  7472 D poing-godot-admob: loading rewarded interstitial ad
+12-27 14:24:32.356  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:32.358  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:32.361  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:35.220  7472  7509 I godot   : ADS 11.3: native nahi mila: No fill.
+12-27 14:24:37.025  7472  7509 I godot   : ADS 13.1: interstitial mila
+12-27 14:24:38.778  7472  7509 I godot   : ADS 14.8: open mila
+12-27 14:24:38.778  7472  7509 I godot   : ADS 14.8: bonus mila
+12-27 14:24:38.778  7472  7509 I godot   : ADS 14.8: rewarded mila
+12-27 14:24:38.795   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@814b240 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=400180 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@c9f9579} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{413b2be com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:38.802  7472  7472 V Godot   : OnPause: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:24:38.897  7472  7581 D poing-godot-admob: Ad showed fullscreen content.
+12-27 14:24:39.018   536   553 V WindowManager: Sent Transition #39 createdAt=12-27 14:24:38.788 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=400180 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9ee8082 Task{6ecb821 #13 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{93916f4 com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:39.090  7472  7584 D poing-godot-admob: Ad recorded an impression.
+12-27 14:24:47.399  7472  7584 D poing-godot-admob: Ad dismissed fullscreen content.
+12-27 14:24:47.424  7472  7472 V Godot   : OnResume: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:24:47.482  7472  7509 D poing-godot-admob: DESTROYING PoingGodotAdMobAppOpenAd
+12-27 14:24:47.642  7472  7472 D poing-godot-admob: loading app open ad
+12-27 14:24:47.642  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:50.263  7472  7509 I godot   : ADS 26.3: open mila
+12-27 14:24:54.050   144   144 I lowmemorykiller: lmkd data connection established
+12-27 14:24:54.083   144   144 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-27 14:24:54.083   144   144 I lowmemorykiller: Properties reinitilized
+12-27 14:24:54.085  7778  7778 I lowmemorykiller: lmkd updated properties successfully
+12-27 14:24:54.085   144   144 I lowmemorykiller: lmkd data connection dropped
+12-27 14:24:54.085   144   144 I lowmemorykiller: closing lmkd data connection
+12-27 14:25:08.742  7472  7509 I godot   : ADS 44.8: native manga 1044960115
+12-27 14:25:08.742  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:25:09.388  7472  7509 I godot   : ADS 45.4: native nahi mila: No fill.
+12-27 14:26:06.264  7472  7509 I godot   : ADS 102.3: native manga 2247696110
+12-27 14:26:06.265  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:26:07.029  7472  7509 I godot   : ADS 103.1: native nahi mila: No fill.
+12-27 14:27:16.156   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@70403a0 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=557543 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@3907b59} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{9efd31e com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:27:16.161  7472  7472 V Godot   : OnPause: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:27:16.216  7472  7582 D poing-godot-admob: Ad showed fullscreen content.
+12-27 14:27:16.361   536   553 V WindowManager: Sent Transition #41 createdAt=12-27 14:27:16.146 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=557543 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9ee8082 Task{6ecb821 #13 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{890068d com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:27:16.395  7472  7584 D poing-godot-admob: Ad recorded an impression.
+12-27 14:27:25.961  7472  7581 D poing-godot-admob: Ad dismissed fullscreen content.
+12-27 14:27:25.975  7472  7509 D poing-godot-admob: DESTROYING PoingGodotAdMobInterstitialAd
+12-27 14:27:25.997  7472  7472 V Godot   : OnResume: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:27:26.045  7472  7472 D poing-godot-admob: loading interstitial ad
+12-27 14:27:26.045  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:27:27.110  7472  7509 I godot   : ADS 183.2: interstitial mila
+== garage
+12-27 14:23:34.140  6870  6901 I godot   : ADS 15.6: bonus mila
+12-27 14:23:36.604  6870  6901 I godot   : ADS 18.1: rewarded mila
+12-27 14:23:42.793  6870  6979 D poing-godot-admob: Ad dismissed fullscreen content.
+12-27 14:23:42.800  6870  6870 V Godot   : OnResume: GodotFragment{6c0c180} (bd5286b9-3b9a-48fe-a1a3-cfd46f079e4e id=0x7f0800a7)
+12-27 14:23:42.812  6870  6901 D poing-godot-admob: DESTROYING PoingGodotAdMobAppOpenAd
+12-27 14:23:42.897  6870  6870 D poing-godot-admob: loading app open ad
+12-27 14:23:42.897  6870  6870 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:23:45.638  6870  6901 I godot   : ADS 27.1: open mila
+12-27 14:23:46.824   536  2385 W ActivityTaskManager: Force removing ActivityRecord{b4d5b58 u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher t11 f}}: app died, no saved state
+12-27 14:23:46.824   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@f641940 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=344136 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@4d07079} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:23:46.891   536  2532 I WindowManager: WIN DEATH: Window{1f457fb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:23:46.891   536  2532 W InputManager-JNI: Input channel object '1f457fb com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher (client)' was disposed without first being removed with the input manager!
+12-27 14:23:47.118   536   553 V WindowManager: Sent Transition #29 createdAt=12-27 14:23:46.824 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=344136 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ab5e2a0 Task{fd4e4b1 #11 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:23:47.169   536   557 W WindowManager: Failed to deliver inset control state change to w=Window{1f457fb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:23:47.379   536  2352 W WindowManager: Exception thrown during dispatchAppVisibility Window{1f457fb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:23:50.053  7157  7157 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 14:23:50.057  7157  7157 I AndroidRuntime: Using default boot image
+12-27 14:23:50.057  7157  7157 I AndroidRuntime: Leaving lock profiling enabled
+12-27 14:23:50.143  7157  7157 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-27 14:23:50.166   536  2589 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} with LAUNCH_SINGLE_INSTANCE_PER_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 14:23:50.175   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@9788013 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=351554 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@1068250} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{55a0c49 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:23:50.181   536   565 I ActivityManager: Start proc 7172:com.syedtechdevelopers.deadrushzombiegame/u0a192 for next-top-activity {com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:23:50.182  7157  7157 I AndroidRuntime: VM exiting with result code 0.
+12-27 14:23:50.440   536   553 V WindowManager: Sent Transition #31 createdAt=12-27 14:23:50.159 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=351554 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{4834618 Task{85f27ef #12 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{9d05871 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:23:51.356  7172  7172 D GodotActivity: Project command line parameters: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:23:51.356  7172  7172 D GodotActivity: Launch intent Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } with parameters []
+12-27 14:23:51.364  7172  7172 V GodotActivity: Creating new Godot fragment instance.
+12-27 14:23:51.417  7172  7172 V Godot   : Initializing Godot plugin registry
+12-27 14:23:51.431  7172  7172 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-27 14:23:51.432  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMob
+12-27 14:23:51.434  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMob
+12-27 14:23:51.434  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:23:51.435  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:23:51.435  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUnityAds
+12-27 14:23:51.436  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUnityAds
+12-27 14:23:51.436  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:23:51.437  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:23:51.437  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:23:51.438  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:23:51.439  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:23:51.440  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:23:51.440  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:23:51.441  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:23:51.441  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdSize
+12-27 14:23:51.441  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdSize
+12-27 14:23:51.441  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdView
+12-27 14:23:51.442  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdView
+12-27 14:23:51.442  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:23:51.443  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:23:51.443  7172  7172 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:23:51.444  7172  7172 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:23:51.444  7172  7172 V Godot   : InitEngine with params: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:23:51.485  7172  7172 V Godot   : Godot native layer initialization completed: true
+12-27 14:23:51.485  7172  7172 V Godot   : Setting up native layer with params: [--xr-mode, off, --fullscreen]
+12-27 14:23:51.524  7172  7172 V Godot   : Godot native layer setup completed
+12-27 14:23:51.525  7172  7172 V Godot   : OnInitRenderView: GodotFragment{49a5e08} (6b538a11-f027-4358-893a-b72378c89d55 id=0x7f0800a7)
+12-27 14:23:51.600  7172  7172 D Godot   : Render view should be transparent: false
+12-27 14:23:51.602  7172  7172 D Godot   : renderingDevice: opengl3 (ProjectSettings)
+12-27 14:23:51.602  7172  7172 D Godot   : 			renderer: gl_compatibility (ProjectSettings)
+12-27 14:23:51.638  7172  7172 V Godot   : OnStart: GodotFragment{49a5e08} (6b538a11-f027-4358-893a-b72378c89d55 id=0x7f0800a7)
+12-27 14:23:51.680  7172  7172 V Godot   : OnResume: GodotFragment{49a5e08} (6b538a11-f027-4358-893a-b72378c89d55 id=0x7f0800a7)
+12-27 14:23:51.816   536  1883 D CoreBackPreview: Window{8ce83cb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@79c1654, mPriority=0, mIsAnimationCallback=false}
+12-27 14:23:52.167  7172  7204 I godot   : Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+12-27 14:23:52.361   536   553 I ActivityTaskManager: Displayed com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher for user 0: +2s202ms
+12-27 14:23:53.093  7172  7211 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[GodotAppLauncher]#1) as ready
+12-27 14:23:53.094  7172  7211 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[GodotAppLauncher]#2) as ready
+12-27 14:23:53.094  7172  7211 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher]#0) as ready
+12-27 14:23:53.194  7172  7204 I godot   : 1: 
+12-27 14:23:53.195  7172  7204 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+12-27 14:23:53.195  7172  7204 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+12-27 14:23:53.195  7172  7204 E godot   : 
+12-27 14:23:53.195  7172  7204 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:275)
+12-27 14:23:53.195  7172  7204 E godot   : ERROR: Method/function failed.
+12-27 14:23:53.195  7172  7204 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:477)
+12-27 14:23:53.196  7172  7204 E godot   : WARNING: shader failed to compile, unable to bind shader.
+12-27 14:23:53.196  7172  7204 E godot   :    at: _version_bind_shader (./drivers/gles3/shader_gles3.h:217)
+12-27 14:23:53.202  7172  7204 I godot   : OpenGL API OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1) - Compatibility - Using Device: Google (Google Inc.) - Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-27 14:23:53.208  7172  7204 I godot   : 
+12-27 14:23:54.453  7172  7204 V Godot   : OnGodotSetupCompleted
+12-27 14:23:54.715  7172  7204 V Godot   : OnGodotMainLoopStarted
+12-27 14:23:54.715   536   553 I ActivityTaskManager: Fully drawn com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher: +4s558ms
+12-27 14:24:00.168  7172  7280 I GoogleMobileAds: GMA(BG) 2: Ad inspector enabled. Ad inspector can increase memory usage on test devices.
+12-27 14:24:00.238  7172  7280 I GoogleMobileAds: GMA(BG) 2: This RequestConfiguration is configured as a test device.
+12-27 14:24:00.526  7172  7204 I godot   : ADS 9.0: native manga 2247696110
+12-27 14:24:00.647  7172  7172 D poing-godot-admob: loading app open ad
+12-27 14:24:00.649  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:00.656  7172  7172 D poing-godot-admob: loading interstitial ad
+12-27 14:24:00.657  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:00.677  7172  7172 D poing-godot-admob: loading rewarded ad
+12-27 14:24:00.678  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:00.679  7172  7172 D poing-godot-admob: loading rewarded interstitial ad
+12-27 14:24:00.681  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:00.682  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:00.708  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:03.521  7172  7204 I godot   : ADS 12.0: native nahi mila: No fill.
+12-27 14:24:04.842  7172  7204 I godot   : ADS 13.4: interstitial mila
+12-27 14:24:06.268  7172  7204 I godot   : ADS 14.8: open mila
+12-27 14:24:06.290   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@ee56dab TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=367678 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@c5bfc08} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{24efa1 com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:06.307  7172  7172 V Godot   : OnPause: GodotFragment{49a5e08} (6b538a11-f027-4358-893a-b72378c89d55 id=0x7f0800a7)
+12-27 14:24:06.375  7172  7279 D poing-godot-admob: Ad showed fullscreen content.
+12-27 14:24:06.694   536   553 V WindowManager: Sent Transition #33 createdAt=12-27 14:24:06.284 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=367678 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{4834618 Task{85f27ef #12 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{4e0c2cb com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:06.911  7172  7282 D poing-godot-admob: Ad recorded an impression.
+12-27 14:24:09.949  7172  7204 I godot   : ADS 18.5: bonus mila
+12-27 14:24:09.949  7172  7204 I godot   : ADS 18.5: rewarded mila
+12-27 14:24:15.224  7172  7172 V Godot   : OnResume: GodotFragment{49a5e08} (6b538a11-f027-4358-893a-b72378c89d55 id=0x7f0800a7)
+12-27 14:24:15.228  7172  7282 D poing-godot-admob: Ad dismissed fullscreen content.
+12-27 14:24:15.287  7172  7204 D poing-godot-admob: DESTROYING PoingGodotAdMobAppOpenAd
+12-27 14:24:15.349  7172  7172 D poing-godot-admob: loading app open ad
+12-27 14:24:15.350  7172  7172 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:18.044  7172  7204 I godot   : ADS 26.6: open mila
+12-27 14:24:19.228   536   789 W ActivityTaskManager: Force removing ActivityRecord{161ccce u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher t12 f}}: app died, no saved state
+12-27 14:24:19.229   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@d7f479e TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=376571 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@937d27f} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:19.304   536  1881 I WindowManager: WIN DEATH: Window{8ce83cb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:24:19.304   536  1881 W InputManager-JNI: Input channel object '8ce83cb com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher (client)' was disposed without first being removed with the input manager!
+12-27 14:24:19.458   536   553 V WindowManager: Sent Transition #35 createdAt=12-27 14:24:19.228 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=376571 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{4834618 Task{85f27ef #12 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:19.485   536   557 W WindowManager: Failed to deliver inset control state change to w=Window{8ce83cb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:24:19.718   536  2352 W WindowManager: Exception thrown during dispatchAppVisibility Window{8ce83cb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:24:22.357  7458  7458 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 14:24:22.361  7458  7458 I AndroidRuntime: Using default boot image
+12-27 14:24:22.361  7458  7458 I AndroidRuntime: Leaving lock profiling enabled
+12-27 14:24:22.442  7458  7458 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-27 14:24:22.468   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@dee7efb TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=383857 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@a5ebb18} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{3e72971 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:22.469   536  2352 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} with LAUNCH_SINGLE_INSTANCE_PER_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 14:24:22.489   536   565 I ActivityManager: Start proc 7472:com.syedtechdevelopers.deadrushzombiegame/u0a192 for next-top-activity {com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:24:22.516  7458  7458 I AndroidRuntime: VM exiting with result code 0.
+12-27 14:24:22.737   536   553 V WindowManager: Sent Transition #37 createdAt=12-27 14:24:22.461 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=383857 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9ee8082 Task{6ecb821 #13 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{c408393 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:23.460  7472  7472 D GodotActivity: Project command line parameters: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:24:23.460  7472  7472 D GodotActivity: Launch intent Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } with parameters []
+12-27 14:24:23.473  7472  7472 V GodotActivity: Creating new Godot fragment instance.
+12-27 14:24:23.538  7472  7472 V Godot   : Initializing Godot plugin registry
+12-27 14:24:23.845  7472  7472 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-27 14:24:23.847  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMob
+12-27 14:24:23.848  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMob
+12-27 14:24:23.856  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:24:23.862  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:24:23.863  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUnityAds
+12-27 14:24:23.863  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUnityAds
+12-27 14:24:23.863  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:24:23.864  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:24:23.864  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:24:23.865  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:24:23.865  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:24:23.865  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:24:23.865  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:24:23.866  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:24:23.866  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdSize
+12-27 14:24:23.867  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdSize
+12-27 14:24:23.867  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdView
+12-27 14:24:23.867  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdView
+12-27 14:24:23.867  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:24:23.868  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:24:23.868  7472  7472 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:24:23.868  7472  7472 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:24:23.869  7472  7472 V Godot   : InitEngine with params: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:24:23.941  7472  7472 V Godot   : Godot native layer initialization completed: true
+12-27 14:24:23.941  7472  7472 V Godot   : Setting up native layer with params: [--xr-mode, off, --fullscreen]
+12-27 14:24:24.010  7472  7472 V Godot   : Godot native layer setup completed
+12-27 14:24:24.013  7472  7472 V Godot   : OnInitRenderView: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:24:24.051  7472  7472 D Godot   : Render view should be transparent: false
+12-27 14:24:24.052  7472  7472 D Godot   : renderingDevice: opengl3 (ProjectSettings)
+12-27 14:24:24.052  7472  7472 D Godot   : 			renderer: gl_compatibility (ProjectSettings)
+12-27 14:24:24.083  7472  7472 V Godot   : OnStart: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:24:24.092  7472  7472 V Godot   : OnResume: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:24:24.112   536  1881 D CoreBackPreview: Window{45f6bdb u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b9f3db6, mPriority=0, mIsAnimationCallback=false}
+12-27 14:24:24.214  7472  7509 I godot   : Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+12-27 14:24:24.347   536   553 I ActivityTaskManager: Displayed com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher for user 0: +1s884ms
+12-27 14:24:25.051  7472  7509 I godot   : 1: 
+12-27 14:24:25.051  7472  7509 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+12-27 14:24:25.051  7472  7509 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+12-27 14:24:25.051  7472  7509 E godot   : 
+12-27 14:24:25.051  7472  7509 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:275)
+12-27 14:24:25.051  7472  7509 E godot   : ERROR: Method/function failed.
+12-27 14:24:25.051  7472  7509 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:477)
+12-27 14:24:25.051  7472  7509 E godot   : WARNING: shader failed to compile, unable to bind shader.
+12-27 14:24:25.051  7472  7509 E godot   :    at: _version_bind_shader (./drivers/gles3/shader_gles3.h:217)
+12-27 14:24:25.056  7472  7509 I godot   : OpenGL API OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1) - Compatibility - Using Device: Google (Google Inc.) - Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-27 14:24:25.066  7472  7509 I godot   : 
+12-27 14:24:25.201  7472  7512 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[GodotAppLauncher]#1) as ready
+12-27 14:24:25.202  7472  7512 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[GodotAppLauncher]#2) as ready
+12-27 14:24:25.204  7472  7512 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher]#0) as ready
+12-27 14:24:26.314  7472  7509 V Godot   : OnGodotSetupCompleted
+12-27 14:24:26.588  7472  7509 V Godot   : OnGodotMainLoopStarted
+12-27 14:24:26.589   536   553 I ActivityTaskManager: Fully drawn com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher: +4s130ms
+12-27 14:24:31.838  7472  7582 I GoogleMobileAds: GMA(BG) 2: Ad inspector enabled. Ad inspector can increase memory usage on test devices.
+12-27 14:24:31.875  7472  7582 I GoogleMobileAds: GMA(BG) 2: This RequestConfiguration is configured as a test device.
+12-27 14:24:32.304  7472  7472 D poing-godot-admob: loading app open ad
+12-27 14:24:32.305  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:32.309  7472  7472 D poing-godot-admob: loading interstitial ad
+12-27 14:24:32.309  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:32.317  7472  7472 D poing-godot-admob: loading rewarded ad
+12-27 14:24:32.317  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:32.351  7472  7509 I godot   : ADS 8.4: native manga 2247696110
+12-27 14:24:32.355  7472  7472 D poing-godot-admob: loading rewarded interstitial ad
+12-27 14:24:32.356  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:32.358  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:32.361  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:35.220  7472  7509 I godot   : ADS 11.3: native nahi mila: No fill.
+12-27 14:24:37.025  7472  7509 I godot   : ADS 13.1: interstitial mila
+12-27 14:24:38.778  7472  7509 I godot   : ADS 14.8: open mila
+12-27 14:24:38.778  7472  7509 I godot   : ADS 14.8: bonus mila
+12-27 14:24:38.778  7472  7509 I godot   : ADS 14.8: rewarded mila
+12-27 14:24:38.795   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@814b240 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=400180 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@c9f9579} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{413b2be com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:38.802  7472  7472 V Godot   : OnPause: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:24:38.897  7472  7581 D poing-godot-admob: Ad showed fullscreen content.
+12-27 14:24:39.018   536   553 V WindowManager: Sent Transition #39 createdAt=12-27 14:24:38.788 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=400180 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9ee8082 Task{6ecb821 #13 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{93916f4 com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:24:39.090  7472  7584 D poing-godot-admob: Ad recorded an impression.
+12-27 14:24:47.399  7472  7584 D poing-godot-admob: Ad dismissed fullscreen content.
+12-27 14:24:47.424  7472  7472 V Godot   : OnResume: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:24:47.482  7472  7509 D poing-godot-admob: DESTROYING PoingGodotAdMobAppOpenAd
+12-27 14:24:47.642  7472  7472 D poing-godot-admob: loading app open ad
+12-27 14:24:47.642  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:24:50.263  7472  7509 I godot   : ADS 26.3: open mila
+12-27 14:24:54.050   144   144 I lowmemorykiller: lmkd data connection established
+12-27 14:24:54.083   144   144 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-27 14:24:54.083   144   144 I lowmemorykiller: Properties reinitilized
+12-27 14:24:54.085  7778  7778 I lowmemorykiller: lmkd updated properties successfully
+12-27 14:24:54.085   144   144 I lowmemorykiller: lmkd data connection dropped
+12-27 14:24:54.085   144   144 I lowmemorykiller: closing lmkd data connection
+12-27 14:25:08.742  7472  7509 I godot   : ADS 44.8: native manga 1044960115
+12-27 14:25:08.742  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:25:09.388  7472  7509 I godot   : ADS 45.4: native nahi mila: No fill.
+12-27 14:26:06.264  7472  7509 I godot   : ADS 102.3: native manga 2247696110
+12-27 14:26:06.265  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:26:07.029  7472  7509 I godot   : ADS 103.1: native nahi mila: No fill.
+12-27 14:27:16.156   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@70403a0 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=557543 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@3907b59} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{9efd31e com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:27:16.161  7472  7472 V Godot   : OnPause: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:27:16.216  7472  7582 D poing-godot-admob: Ad showed fullscreen content.
+12-27 14:27:16.361   536   553 V WindowManager: Sent Transition #41 createdAt=12-27 14:27:16.146 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=557543 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9ee8082 Task{6ecb821 #13 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{890068d com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:27:16.395  7472  7584 D poing-godot-admob: Ad recorded an impression.
+12-27 14:27:25.961  7472  7581 D poing-godot-admob: Ad dismissed fullscreen content.
+12-27 14:27:25.975  7472  7509 D poing-godot-admob: DESTROYING PoingGodotAdMobInterstitialAd
+12-27 14:27:25.997  7472  7472 V Godot   : OnResume: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:27:26.045  7472  7472 D poing-godot-admob: loading interstitial ad
+12-27 14:27:26.045  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:27:27.110  7472  7509 I godot   : ADS 183.2: interstitial mila
+12-27 14:27:45.530   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@723cd82 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=586918 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@7684c93} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{b6f94d0 com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:27:45.538  7472  7472 V Godot   : OnPause: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:27:45.586  7472  7584 D poing-godot-admob: Ad showed fullscreen content.
+12-27 14:27:45.696   536   553 V WindowManager: Sent Transition #43 createdAt=12-27 14:27:45.523 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.google.android.libraries.ads.mobile.sdk.common.AdActivity} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=2 lastActiveTime=586918 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9ee8082 Task{6ecb821 #13 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{9dbf9d com.google.android.libraries.ads.mobile.sdk.common.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:27:45.765  7472  7584 D poing-godot-admob: Ad recorded an impression.
+12-27 14:27:51.369  7472  7509 I godot   : ADS 207.4: native manga 1044960115
+12-27 14:27:51.374  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:27:52.986  7472  7509 I godot   : ADS 209.0: native nahi mila: No fill.
+12-27 14:27:55.474  7472  7581 D poing-godot-admob: User earned the reward.
+12-27 14:28:28.915  7472  7472 V Godot   : OnResume: GodotFragment{6f2d0e4} (64deb3be-fb0a-4e44-9b80-09ed0dd7ece4 id=0x7f0800a7)
+12-27 14:28:28.924  7472  7584 D poing-godot-admob: Ad dismissed fullscreen content.
+12-27 14:28:28.949  7472  7509 D poing-godot-admob: DESTROYING PoingGodotAdMobRewardedAd
+12-27 14:28:29.019  7472  7472 D poing-godot-admob: loading rewarded ad
+12-27 14:28:29.022  7472  7472 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:28:31.291  7472  7509 I godot   : ADS 247.3: rewarded mila
+== levels
+12-27 14:29:49.415  8712  8712 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUnityAds
+12-27 14:29:49.415  8712  8712 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:29:49.416  8712  8712 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:29:49.416  8712  8712 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:29:49.417  8712  8712 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:29:49.422  8712  8712 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:29:49.423  8712  8712 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:29:49.423  8712  8712 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:29:49.424  8712  8712 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:29:49.424  8712  8712 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdSize
+12-27 14:29:49.435  8712  8712 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdSize
+12-27 14:29:49.435  8712  8712 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdView
+12-27 14:29:49.436  8712  8712 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdView
+12-27 14:29:49.455  8712  8712 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:29:49.455  8712  8712 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:29:49.456  8712  8712 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:29:49.456  8712  8712 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:29:49.456  8712  8712 V Godot   : InitEngine with params: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:29:49.479  8712  8712 V Godot   : Godot native layer initialization completed: true
+12-27 14:29:49.479  8712  8712 V Godot   : Setting up native layer with params: [--xr-mode, off, --fullscreen]
+12-27 14:29:49.612  8712  8712 V Godot   : Godot native layer setup completed
+12-27 14:29:49.617  8712  8712 V Godot   : OnInitRenderView: GodotFragment{872444c} (00506e50-a62d-4457-81ed-04bf0809a785 id=0x7f0800a7)
+12-27 14:29:49.644  8712  8712 D Godot   : Render view should be transparent: false
+12-27 14:29:49.644  8712  8712 D Godot   : renderingDevice: opengl3 (ProjectSettings)
+12-27 14:29:49.644  8712  8712 D Godot   : 			renderer: gl_compatibility (ProjectSettings)
+12-27 14:29:49.715  8712  8712 V Godot   : OnStart: GodotFragment{872444c} (00506e50-a62d-4457-81ed-04bf0809a785 id=0x7f0800a7)
+12-27 14:29:49.719  8712  8712 V Godot   : OnResume: GodotFragment{872444c} (00506e50-a62d-4457-81ed-04bf0809a785 id=0x7f0800a7)
+12-27 14:29:49.766   536  2589 D CoreBackPreview: Window{bc302a3 u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@76bb91e, mPriority=0, mIsAnimationCallback=false}
+12-27 14:29:50.111  8712  8746 I godot   : Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+12-27 14:29:50.306   536   553 I ActivityTaskManager: Displayed com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher for user 0: +2s585ms
+12-27 14:29:50.965  8712  8752 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[GodotAppLauncher]#1) as ready
+12-27 14:29:50.965  8712  8752 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[GodotAppLauncher]#2) as ready
+12-27 14:29:50.965  8712  8752 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher]#0) as ready
+12-27 14:29:51.276  8712  8746 I godot   : 1: 
+12-27 14:29:51.276  8712  8746 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+12-27 14:29:51.276  8712  8746 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+12-27 14:29:51.276  8712  8746 E godot   : 
+12-27 14:29:51.276  8712  8746 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:275)
+12-27 14:29:51.276  8712  8746 E godot   : ERROR: Method/function failed.
+12-27 14:29:51.276  8712  8746 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:477)
+12-27 14:29:51.277  8712  8746 E godot   : WARNING: shader failed to compile, unable to bind shader.
+12-27 14:29:51.277  8712  8746 E godot   :    at: _version_bind_shader (./drivers/gles3/shader_gles3.h:217)
+12-27 14:29:51.296  8712  8746 I godot   : OpenGL API OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1) - Compatibility - Using Device: Google (Google Inc.) - Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-27 14:29:51.333  8712  8746 I godot   : 
+12-27 14:29:52.718  8712  8746 V Godot   : OnGodotSetupCompleted
+12-27 14:29:52.991  8712  8746 V Godot   : OnGodotMainLoopStarted
+12-27 14:29:52.993   536   553 I ActivityTaskManager: Fully drawn com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher: +5s274ms
+12-27 14:29:54.124  8712  8746 E godot   : ERROR: Attempting to use an uninitialized RID
+12-27 14:29:54.125  8712  8746 E godot   :    at: get_or_null (./core/templates/rid_owner.h:247)
+12-27 14:29:56.584  8712  8820 I GoogleMobileAds: GMA(BG) 3: Ad inspector enabled. Ad inspector can increase memory usage on test devices.
+12-27 14:29:56.697  8712  8820 I GoogleMobileAds: GMA(BG) 3: This RequestConfiguration is configured as a test device.
+12-27 14:29:58.920  8712  8746 I godot   : ADS 9.4: native manga 2247696110
+12-27 14:29:58.921  8712  8712 D poing-godot-admob: loading app open ad
+12-27 14:29:58.922  8712  8712 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:29:58.928  8712  8712 D poing-godot-admob: loading interstitial ad
+12-27 14:29:58.928  8712  8712 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:29:58.929  8712  8712 D poing-godot-admob: loading rewarded ad
+12-27 14:29:58.929  8712  8712 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:29:58.930  8712  8712 D poing-godot-admob: loading rewarded interstitial ad
+12-27 14:29:58.930  8712  8712 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:29:58.930  8712  8712 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:29:58.939  8712  8712 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:01.736  8712  8746 I godot   : ADS 12.3: native nahi mila: No fill.
+12-27 14:30:03.489  8712  8746 I godot   : ADS 14.0: interstitial mila
+12-27 14:30:04.226  8712  8746 I godot   : ADS 14.7: open mila
+12-27 14:30:04.780  8712  8746 I godot   : ADS 15.3: rewarded mila
+12-27 14:30:04.780  8712  8746 I godot   : ADS 15.3: bonus mila
+12-27 14:30:15.525   536   957 W ActivityTaskManager: Force removing ActivityRecord{c2b635a u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher t16 f}}: app died, no saved state
+12-27 14:30:15.526   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@93a7601 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=16 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=709447 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@39ebca6} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:30:15.639   536   557 W WindowManager: Failed to deliver inset control state change to w=Window{bc302a3 u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:30:15.673   536   550 I WindowManager: WIN DEATH: Window{bc302a3 u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:30:15.673   536   550 W InputManager-JNI: Input channel object 'bc302a3 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher (client)' was disposed without first being removed with the input manager!
+12-27 14:30:15.859   536   553 V WindowManager: Sent Transition #56 createdAt=12-27 14:30:15.525 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=16 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=709447 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{1b7a23f Task{85ae98b #16 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:30:15.946   536   557 W WindowManager: Failed to deliver inset control state change to w=Window{bc302a3 u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:30:15.995  8967  8967 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 14:30:16.000  8967  8967 I AndroidRuntime: Using default boot image
+12-27 14:30:16.000  8967  8967 I AndroidRuntime: Leaving lock profiling enabled
+12-27 14:30:16.178   536   937 W WindowManager: Exception thrown during dispatchAppVisibility Window{bc302a3 u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:30:16.377  8967  8967 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-27 14:30:16.533   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@9336087 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=17 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=737922 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@1b36bb4} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{56de3dd com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:30:16.552   536  1289 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} with LAUNCH_SINGLE_INSTANCE_PER_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 14:30:16.568   536   565 I ActivityManager: Start proc 8981:com.syedtechdevelopers.deadrushzombiegame/u0a192 for next-top-activity {com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:30:16.589  8967  8967 I AndroidRuntime: VM exiting with result code 0.
+12-27 14:30:17.082   536   553 V WindowManager: Sent Transition #58 createdAt=12-27 14:30:16.525 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=17 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=737922 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{5403a54 Task{6e140b7 #17 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{f169dfd com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:30:17.413  8981  8981 D GodotActivity: Project command line parameters: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:30:17.414  8981  8981 D GodotActivity: Launch intent Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } with parameters []
+12-27 14:30:17.425  8981  8981 V GodotActivity: Creating new Godot fragment instance.
+12-27 14:30:17.688  8981  8981 V Godot   : Initializing Godot plugin registry
+12-27 14:30:17.713  8981  8981 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-27 14:30:17.713  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMob
+12-27 14:30:17.715  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMob
+12-27 14:30:17.715  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:30:17.716  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:30:17.716  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUnityAds
+12-27 14:30:17.717  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUnityAds
+12-27 14:30:17.717  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:30:17.718  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:30:17.718  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:30:17.719  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:30:17.720  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:30:17.720  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:30:17.721  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:30:17.721  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:30:17.721  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdSize
+12-27 14:30:17.722  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdSize
+12-27 14:30:17.722  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdView
+12-27 14:30:17.723  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdView
+12-27 14:30:17.723  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:30:17.724  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:30:17.725  8981  8981 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:30:17.726  8981  8981 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:30:17.727  8981  8981 V Godot   : InitEngine with params: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:30:17.738  8981  8981 V Godot   : Godot native layer initialization completed: true
+12-27 14:30:17.739  8981  8981 V Godot   : Setting up native layer with params: [--xr-mode, off, --fullscreen]
+12-27 14:30:17.870  8981  8981 V Godot   : Godot native layer setup completed
+12-27 14:30:17.871  8981  8981 V Godot   : OnInitRenderView: GodotFragment{bed3edd} (9ab90a63-3eff-4910-9356-33b32a4a9f12 id=0x7f0800a7)
+12-27 14:30:17.964  8981  8981 D Godot   : Render view should be transparent: false
+12-27 14:30:17.964  8981  8981 D Godot   : renderingDevice: opengl3 (ProjectSettings)
+12-27 14:30:17.964  8981  8981 D Godot   : 			renderer: gl_compatibility (ProjectSettings)
+12-27 14:30:18.007  8981  8981 V Godot   : OnStart: GodotFragment{bed3edd} (9ab90a63-3eff-4910-9356-33b32a4a9f12 id=0x7f0800a7)
+12-27 14:30:18.009  8981  8981 V Godot   : OnResume: GodotFragment{bed3edd} (9ab90a63-3eff-4910-9356-33b32a4a9f12 id=0x7f0800a7)
+12-27 14:30:18.031   536  2532 D CoreBackPreview: Window{60efc7f u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@71f7938, mPriority=0, mIsAnimationCallback=false}
+12-27 14:30:18.352  8981  9014 I godot   : Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+12-27 14:30:18.523   536   553 I ActivityTaskManager: Displayed com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher for user 0: +1s997ms
+12-27 14:30:19.099  8981  9018 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[GodotAppLauncher]#1) as ready
+12-27 14:30:19.100  8981  9018 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[GodotAppLauncher]#2) as ready
+12-27 14:30:19.100  8981  9018 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher]#0) as ready
+12-27 14:30:19.568  8981  9014 I godot   : 1: 
+12-27 14:30:19.568  8981  9014 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+12-27 14:30:19.568  8981  9014 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+12-27 14:30:19.568  8981  9014 E godot   : 
+12-27 14:30:19.568  8981  9014 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:275)
+12-27 14:30:19.568  8981  9014 E godot   : ERROR: Method/function failed.
+12-27 14:30:19.568  8981  9014 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:477)
+12-27 14:30:19.569  8981  9014 E godot   : WARNING: shader failed to compile, unable to bind shader.
+12-27 14:30:19.569  8981  9014 E godot   :    at: _version_bind_shader (./drivers/gles3/shader_gles3.h:217)
+12-27 14:30:19.574  8981  9014 I godot   : OpenGL API OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1) - Compatibility - Using Device: Google (Google Inc.) - Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-27 14:30:19.607  8981  9014 I godot   : 
+12-27 14:30:21.035  8981  9014 V Godot   : OnGodotSetupCompleted
+12-27 14:30:21.312  8981  9014 V Godot   : OnGodotMainLoopStarted
+12-27 14:30:21.313   536   553 I ActivityTaskManager: Fully drawn com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher: +4s795ms
+12-27 14:30:24.960  8981  9087 I GoogleMobileAds: GMA(BG) 3: Ad inspector enabled. Ad inspector can increase memory usage on test devices.
+12-27 14:30:25.080  8981  9087 I GoogleMobileAds: GMA(BG) 3: This RequestConfiguration is configured as a test device.
+12-27 14:30:27.433  8981  8981 D poing-godot-admob: loading app open ad
+12-27 14:30:27.433  8981  8981 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:27.437  8981  9014 I godot   : ADS 9.7: native manga 2247696110
+12-27 14:30:27.442  8981  8981 D poing-godot-admob: loading interstitial ad
+12-27 14:30:27.442  8981  8981 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:27.443  8981  8981 D poing-godot-admob: loading rewarded ad
+12-27 14:30:27.443  8981  8981 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:27.445  8981  8981 D poing-godot-admob: loading rewarded interstitial ad
+12-27 14:30:27.445  8981  8981 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:27.446  8981  8981 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:27.449  8981  8981 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:30.258  8981  9014 I godot   : ADS 12.5: native nahi mila: No fill.
+12-27 14:30:31.989  8981  9014 I godot   : ADS 14.2: interstitial mila
+12-27 14:30:31.989  8981  9014 I godot   : ADS 14.2: open mila
+12-27 14:30:32.986  8981  9014 I godot   : ADS 15.2: rewarded mila
+12-27 14:30:32.986  8981  9014 I godot   : ADS 15.2: bonus mila
+12-27 14:30:44.303   536  2532 W ActivityTaskManager: Force removing ActivityRecord{ffd2bb6 u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher t17 f}}: app died, no saved state
+12-27 14:30:44.313   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@8c9b954 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=17 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=738178 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@f53b0fd} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:30:44.443   536  1882 I WindowManager: WIN DEATH: Window{60efc7f u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:30:44.443   536  1882 W InputManager-JNI: Input channel object '60efc7f com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher (client)' was disposed without first being removed with the input manager!
+12-27 14:30:44.594   536   553 V WindowManager: Sent Transition #60 createdAt=12-27 14:30:44.303 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=17 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=null topActivity=null origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=0 lastActiveTime=738178 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{5403a54 Task{6e140b7 #17 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:30:44.818   536   557 W WindowManager: Failed to deliver inset control state change to w=Window{60efc7f u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:30:44.843   536  1882 W WindowManager: Exception thrown during dispatchAppVisibility Window{60efc7f u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher EXITING}
+12-27 14:30:44.887  9233  9233 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 14:30:44.892  9233  9233 I AndroidRuntime: Using default boot image
+12-27 14:30:44.892  9233  9233 I AndroidRuntime: Leaving lock profiling enabled
+12-27 14:30:45.216  9233  9233 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-27 14:30:45.342   536  1289 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} with LAUNCH_SINGLE_INSTANCE_PER_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-27 14:30:45.346   870   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@8078c4d TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=18 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=766731 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@8846302} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{c14f413 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:30:45.410  9233  9233 I AndroidRuntime: VM exiting with result code 0.
+12-27 14:30:45.431   536   565 I ActivityManager: Start proc 9248:com.syedtechdevelopers.deadrushzombiegame/u0a192 for next-top-activity {com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}
+12-27 14:30:45.743   536   553 V WindowManager: Sent Transition #62 createdAt=12-27 14:30:45.323 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=18 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } baseActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} topActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} origActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher} realActivity=ComponentInfo{com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotApp} numActivities=1 lastActiveTime=766731 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{d4ca01b Task{fdac80f #18 type=standard A=10192:com.syedtechdevelopers.deadrushzombiegame}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{24a95b8 com.godot.game.GodotAppLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 14:30:46.786  9248  9248 D GodotActivity: Project command line parameters: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:30:46.786  9248  9248 D GodotActivity: Launch intent Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher } with parameters []
+12-27 14:30:46.795  9248  9248 V GodotActivity: Creating new Godot fragment instance.
+12-27 14:30:46.859  9248  9248 V Godot   : Initializing Godot plugin registry
+12-27 14:30:46.884  9248  9248 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-27 14:30:46.900  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMob
+12-27 14:30:46.910  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMob
+12-27 14:30:46.911  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:30:46.913  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobNativeOverlayAd
+12-27 14:30:46.914  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUnityAds
+12-27 14:30:46.914  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUnityAds
+12-27 14:30:46.914  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:30:46.916  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAppOpenAd
+12-27 14:30:46.916  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:30:46.919  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedAd
+12-27 14:30:46.919  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:30:46.920  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobUserMessagingPlatform
+12-27 14:30:46.920  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:30:46.921  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobRewardedInterstitialAd
+12-27 14:30:46.921  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdSize
+12-27 14:30:46.921  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdSize
+12-27 14:30:46.926  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobAdView
+12-27 14:30:46.927  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobAdView
+12-27 14:30:46.927  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:30:46.928  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobConsentInformation
+12-27 14:30:46.928  9248  9248 I GodotPluginRegistry: Initializing Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:30:46.928  9248  9248 I GodotPluginRegistry: Completed initialization for Godot plugin PoingGodotAdMobInterstitialAd
+12-27 14:30:46.929  9248  9248 V Godot   : InitEngine with params: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+12-27 14:30:46.955  9248  9248 V Godot   : Godot native layer initialization completed: true
+12-27 14:30:46.955  9248  9248 V Godot   : Setting up native layer with params: [--xr-mode, off, --fullscreen]
+12-27 14:30:47.032  9248  9248 V Godot   : Godot native layer setup completed
+12-27 14:30:47.033  9248  9248 V Godot   : OnInitRenderView: GodotFragment{57817ab} (10760e20-b2b7-4d07-9fe9-49e4189d8bb1 id=0x7f0800a7)
+12-27 14:30:47.050  9248  9248 D Godot   : Render view should be transparent: false
+12-27 14:30:47.050  9248  9248 D Godot   : renderingDevice: opengl3 (ProjectSettings)
+12-27 14:30:47.050  9248  9248 D Godot   : 			renderer: gl_compatibility (ProjectSettings)
+12-27 14:30:47.073  9248  9248 V Godot   : OnStart: GodotFragment{57817ab} (10760e20-b2b7-4d07-9fe9-49e4189d8bb1 id=0x7f0800a7)
+12-27 14:30:47.076  9248  9248 V Godot   : OnResume: GodotFragment{57817ab} (10760e20-b2b7-4d07-9fe9-49e4189d8bb1 id=0x7f0800a7)
+12-27 14:30:47.112   536  2666 D CoreBackPreview: Window{ae09a71 u0 com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@26955c4, mPriority=0, mIsAnimationCallback=false}
+12-27 14:30:47.332  9248  9277 I godot   : Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+12-27 14:30:47.467   536   553 I ActivityTaskManager: Displayed com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher for user 0: +2s149ms
+12-27 14:30:48.160  9248  9281 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[GodotAppLauncher]#1) as ready
+12-27 14:30:48.161  9248  9281 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[GodotAppLauncher]#2) as ready
+12-27 14:30:48.162  9248  9281 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher]#0) as ready
+12-27 14:30:48.327  9248  9277 I godot   : 1: 
+12-27 14:30:48.327  9248  9277 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+12-27 14:30:48.327  9248  9277 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+12-27 14:30:48.327  9248  9277 E godot   : 
+12-27 14:30:48.327  9248  9277 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:275)
+12-27 14:30:48.327  9248  9277 E godot   : ERROR: Method/function failed.
+12-27 14:30:48.327  9248  9277 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:477)
+12-27 14:30:48.328  9248  9277 E godot   : WARNING: shader failed to compile, unable to bind shader.
+12-27 14:30:48.328  9248  9277 E godot   :    at: _version_bind_shader (./drivers/gles3/shader_gles3.h:217)
+12-27 14:30:48.331  9248  9277 I godot   : OpenGL API OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1) - Compatibility - Using Device: Google (Google Inc.) - Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-27 14:30:48.338  9248  9277 I godot   : 
+12-27 14:30:49.601  9248  9277 V Godot   : OnGodotSetupCompleted
+12-27 14:30:49.884  9248  9277 V Godot   : OnGodotMainLoopStarted
+12-27 14:30:49.885   536   553 I ActivityTaskManager: Fully drawn com.syedtechdevelopers.deadrushzombiegame/com.godot.game.GodotAppLauncher: +4s574ms
+12-27 14:30:53.511  9248  9351 I GoogleMobileAds: GMA(BG) 1: Ad inspector enabled. Ad inspector can increase memory usage on test devices.
+12-27 14:30:53.542  9248  9352 I GoogleMobileAds: GMA(BG) 2: This RequestConfiguration is configured as a test device.
+12-27 14:30:55.897  9248  9248 D poing-godot-admob: loading app open ad
+12-27 14:30:55.897  9248  9248 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:55.899  9248  9277 I godot   : ADS 8.9: native manga 2247696110
+12-27 14:30:55.915  9248  9248 D poing-godot-admob: loading interstitial ad
+12-27 14:30:55.928  9248  9248 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:55.933  9248  9248 D poing-godot-admob: loading rewarded ad
+12-27 14:30:55.938  9248  9248 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:55.939  9248  9248 D poing-godot-admob: loading rewarded interstitial ad
+12-27 14:30:55.940  9248  9248 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:55.941  9248  9248 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:55.943  9248  9248 D poing-godot-admob: Godot-PoingStudios-5.2.0
+12-27 14:30:58.811  9248  9277 I godot   : ADS 11.9: native nahi mila: No fill.
+12-27 14:30:59.872  9248  9277 I godot   : ADS 12.9: interstitial mila
+12-27 14:31:00.898  9248  9277 I godot   : ADS 13.9: open mila
+12-27 14:31:01.322  9248  9277 I godot   : ADS 14.4: rewarded mila
+12-27 14:31:01.323  9248  9277 I godot   : ADS 14.4: bonus mila

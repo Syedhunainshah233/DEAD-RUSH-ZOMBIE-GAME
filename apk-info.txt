@@ -1,0 +1,64 @@
+Signed with the TEST key (no signing secrets in this repo)
+total 346420
+drwxr-xr-x  2 runner runner      4096 Dec 27 14:17 .
+drwxr-xr-x 14 runner runner      4096 Dec 27 14:17 ..
+-rw-r--r--  1 runner runner 101027150 Dec 27 14:17 DeadRush-website.apk
+-rw-r--r--  1 runner runner 126921201 Dec 27 14:16 DeadRush.aab
+-rw-r--r--  1 runner runner 126765313 Dec 27 14:16 DeadRush.apk
+Signer #1 certificate DN: CN=Android Debug, O=Android, C=US
+Signer #1 certificate SHA-256 digest: a7309930cb79b3d092110eb2f3f50cbc136c11fb0760184d05fffd668821172f
+Signer #1 certificate SHA-1 digest: 7c30a8ce0c73d016216bac5095d0f42d7f00f473
+Signer #1 certificate MD5 digest: a02af7143c906fa203fd47589accd565
+package: name='com.syedtechdevelopers.deadrushzombiegame' versionCode='12' versionName='3.1.2' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+minSdkVersion:'24'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='com.google.android.gms.permission.AD_ID'
+uses-permission: name='android.permission.AD_ID'
+uses-permission: name='android.permission.READ_BASIC_PHONE_STATE'
+uses-permission: name='android.permission.ACCESS_ADSERVICES_TOPICS'
+uses-permission: name='android.permission.ACCESS_ADSERVICES_ATTRIBUTION'
+uses-permission: name='android.permission.WAKE_LOCK'
+uses-permission: name='android.permission.FOREGROUND_SERVICE'
+uses-permission: name='com.syedtechdevelopers.deadrushzombiegame.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'Dead Rush: Zombie Game'
+feature-group: label=''
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+native-code: 'arm64-v8a' 'armeabi-v7a'
+            A: http://schemas.android.com/apk/res/android:name(0x01010003)="com.google.android.gms.ads.APPLICATION_ID" (Raw: "com.google.android.gms.ads.APPLICATION_ID")
+            A: http://schemas.android.com/apk/res/android:value(0x01010024)="ca-app-pub-7604050653942088~2543562268" (Raw: "ca-app-pub-7604050653942088~2543562268")
+          E: activity (line=113)
+--
+            A: http://schemas.android.com/apk/res/android:name(0x01010003)="org.godotengine.plugin.v2.PoingGodotAdMob" (Raw: "org.godotengine.plugin.v2.PoingGodotAdMob")
+            A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.poingstudios.godot.admob.ads.PoingGodotAdMob" (Raw: "com.poingstudios.godot.admob.ads.PoingGodotAdMob")
+          E: meta-data (line=145)
+            A: http://schemas.android.com/apk/res/android:name(0x01010003)="org.godotengine.plugin.v2.PoingGodotAdMobAdView" (Raw: "org.godotengine.plugin.v2.PoingGodotAdMobAdView")
+            A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.poingstudios.godot.admob.ads.PoingGodotAdMobAdView" (Raw: "com.poingstudios.godot.admob.ads.PoingGodotAdMobAdView")
+          E: meta-data (line=148)
+            A: http://schemas.android.com/apk/res/android:name(0x01010003)="org.godotengine.plugin.v2.PoingGodotAdMobAdSize" (Raw: "org.godotengine.plugin.v2.PoingGodotAdMobAdSize")
+            A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.poingstudios.godot.admob.ads.PoingGodotAdMobAdSize" (Raw: "com.poingstudios.godot.admob.ads.PoingGodotAdMobAdSize")
+          E: meta-data (line=151)
+            A: http://schemas.android.com/apk/res/android:name(0x01010003)="org.godotengine.plugin.v2.PoingGodotAdMobInterstitialAd" (Raw: "org.godotengine.plugin.v2.PoingGodotAdMobInterstitialAd")
+            A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.poingstudios.godot.admob.ads.PoingGodotAdMobInterstitialAd" (Raw: "com.poingstudios.godot.admob.ads.PoingGodotAdMobInterstitialAd")
+          E: meta-data (line=154)
+            A: http://schemas.android.com/apk/res/android:name(0x01010003)="org.godotengine.plugin.v2.PoingGodotAdMobRewardedAd" (Raw: "org.godotengine.plugin.v2.PoingGodotAdMobRewardedAd")
+            A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.poingstudios.godot.admob.ads.PoingGodotAdMobRewardedAd" (Raw: "com.poingstudios.godot.admob.ads.PoingGodotAdMobRewardedAd")
+          E: meta-data (line=157)
+            A: http://schemas.android.com/apk/res/android:name(0x01010003)="org.godotengine.plugin.v2.PoingGodotAdMobRewardedInterstitialAd" (Raw: "org.godotengine.plugin.v2.PoingGodotAdMobRewardedInterstitialAd")
+            A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.poingstudios.godot.admob.ads.PoingGodotAdMobRewardedInterstitialAd" (Raw: "com.poingstudios.godot.admob.ads.PoingGodotAdMobRewardedInterstitialAd")
+          E: meta-data (line=160)
+            A: http://schemas.android.com/apk/res/android:name(0x01010003)="org.godotengine.plugin.v2.PoingGodotAdMobConsentInformation" (Raw: "org.godotengine.plugin.v2.PoingGodotAdMobConsentInformation")
+            A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.poingstudios.godot.admob.ads.PoingGodotAdMobConsentInformation" (Raw: "com.poingstudios.godot.admob.ads.PoingGodotAdMobConsentInformation")
+          E: meta-data (line=163)
+            A: http://schemas.android.com/apk/res/android:name(0x01010003)="org.godotengine.plugin.v2.PoingGodotAdMobUserMessagingPlatform" (Raw: "org.godotengine.plugin.v2.PoingGodotAdMobUserMessagingPlatform")
+            A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.poingstudios.godot.admob.ads.PoingGodotAdMobUserMessagingPlatform" (Raw: "com.poingstudios.godot.admob.ads.PoingGodotAdMobUserMessagingPlatform")
+          E: meta-data (line=166)
+            A: http://schemas.android.com/apk/res/android:name(0x01010003)="org.godotengine.plugin.v2.PoingGodotAdMobAppOpenAd" (Raw: "org.godotengine.plugin.v2.PoingGodotAdMobAppOpenAd")
+            A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.poingstudios.godot.admob.ads.PoingGodotAdMobAppOpenAd" (Raw: "com.poingstudios.godot.admob.ads.PoingGodotAdMobAppOpenAd")
+            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0xd000ffff
+            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000fb0
+            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x40000fff
+            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x000005a0
+117cc98b3267b4c1ee9c13f5c507ec654f9d784b417afa245ba10af45396995f  build/DeadRush.apk

@@ -1,0 +1,38 @@
+GAME RUNNING: home page
+NO AD, AS IT SHOULD BE: a3_start
+NO AD, AS IT SHOULD BE: first result page
+GAME RUNNING: first match
+AD SHOWN: a6_garage_ad
+AD CLOSED: a6_garage_ad
+GAME RUNNING: result, ad, garage
+AD SHOWN: b1_app_open1
+AD CLOSED: b1_app_open1
+AD SHOWN: b1_app_open2
+AD CLOSED: b1_app_open2
+AD SHOWN: b1_app_open3
+AD CLOSED: b1_app_open3
+AD SHOWN: b1_app_open4
+AD CLOSED: b1_app_open4
+AD SHOWN: b1_app_open5
+AD CLOSED: b1_app_open5
+GAME RUNNING: second launch
+NO AD, AS IT SHOULD BE: b4_start
+NO AD, AS IT SHOULD BE: level 5 result page
+GAME RUNNING: match, result
+AD SHOWN: b7_again_ad
+AD CLOSED: b7_again_ad
+GAME RUNNING: drive again, ad, match
+AD SHOWN: c2_reward
+AD CLOSED: c2_reward
+GAME RUNNING: garage
+NO AD, AS IT SHOULD BE: garage drive
+GAME RUNNING: drive from the garage
+GAME RUNNING: no internet
+NO AD, AS IT SHOULD BE: e1_start
+GAME RUNNING: level 1
+NO AD, AS IT SHOULD BE: e2_start
+GAME RUNNING: level 2
+NO AD, AS IT SHOULD BE: e3_start
+GAME RUNNING: level 3
+NO AD, AS IT SHOULD BE: e4_start
+GAME RUNNING: level 4
